@@ -1,0 +1,163 @@
+{
+  "study_metadata": {
+    "study_identifiers": [],
+    "study_phase": null,
+    "study_design": null,
+    "sponsor_information": null,
+    "study_status": null,
+    "study_start_date": null,
+    "study_end_date": null,
+    "participating_countries": [],
+    "study_group_classification": null
+  },
+  "population_characteristics": {
+    "sample_size_n": null,
+    "disease_indication": null,
+    "disease_subtype": null,
+    "population_treatment_status": null,
+    "population_category": null,
+    "median_age": null,
+    "age_range": null,
+    "gender_distribution": null,
+    "ecog_performance_status": null
+  },
+  "dosing_administration": {
+    "route_of_administration": null,
+    "dose_level": null,
+    "dose_unit": null,
+    "dosing_schedule": null,
+    "cycle_length": null,
+    "infusion_duration": null,
+    "combination_therapy_drugs": [],
+    "dose_escalation_method": null,
+    "dose_modification_rules": null,
+    "treatment_discontinuation_rules": null,
+    "treatment_exposure_duration": null,
+    "number_of_treatment_cycles": null,
+    "total_patients_exposed": null
+  },
+  "safety_data": {
+    "adverse_events": [],
+    "death_count": null,
+    "qtc_interval_change": null,
+    "cardiac_safety_interpretation": null,
+    "hepatotoxicity_warning": null,
+    "lft_monitoring_requirements": null
+  },
+  "efficacy_outcomes": {
+    "objective_response_rate": null,
+    "complete_response_count": null,
+    "complete_response_rate": null,
+    "partial_response_count": null,
+    "partial_response_rate": null,
+    "stable_disease_mention": false
+  },
+  "clinical_studies_data": {
+    "clinical_studies": [],
+    "stable_disease_rate": null,
+    "median_time_to_response": null,
+    "median_duration_of_response": null,
+    "median_pfs": null,
+    "median_os": null,
+    "subgroup_efficacy_comparison": null,
+    "confidence_intervals_efficacy": null
+  },
+  "pharmacokinetics": {
+    "pk_objectives_narrative": null,
+    "auc_value": null,
+    "cmax_value": null,
+    "elimination_half_life": null,
+    "plasma_protein_binding": "94%",
+    "clearance_total": null,
+    "volume_of_distribution": "Approaches total body water",
+    "metabolism_pathway": "UGT1A1",
+    "pk_species": null,
+    "alp_alkaline_phosphatase": null,
+    "tc_total_cholesterol": null,
+    "tg_triglycerides": null,
+    "pl_phospholipids": null,
+    "tbil_total_bilirubin": null,
+    "dbil_direct_bilirubin": null,
+    "glc_glucose": null,
+    "bun_blood_urea_nitrogen": null,
+    "cre_creatinine": null,
+    "na_sodium": null,
+    "alt_alanine_aminotransferase": null,
+    "ast_aspartate_aminotransferase": null,
+    "ldh_lactate_dehydrogenase": null,
+    "gtp_gamma_glutamyl_transpeptidase": null
+  },
+  "eligibility_criteria": {
+    "eligibility_anc_threshold": null,
+    "eligibility_platelet_threshold": null,
+    "eligibility_creatinine_clearance": null,
+    "eligibility_bilirubin_threshold": null,
+    "eligibility_alt_ast_threshold": null,
+    "hepatic_impairment_exclusion": null
+  },
+  "treatment_management": {
+    "toxicity_stopping_criteria": null,
+    "dose_reduction_schedule": [],
+    "treatment_delay_rules": null,
+    "supportive_care_requirements": []
+  },
+  "mechanism_of_action": {
+    "mechanism_description": null,
+    "molecular_targets": [],
+    "cellular_effects": null
+  },
+  "preclinical_toxicology": {
+    "single_dose_toxicity": "Single dose studies in rats and dogs are mentioned in the table of contents under section 4.3.1, but specific data is not provided in the extracted text.",
+    "repeat_dose_toxicity": "Repeat dose studies in rats and dogs are mentioned in the table of contents under section 4.3.2, but specific data is not provided in the extracted text.",
+    "toxicity_species": "Rats and dogs are identified as the species used for toxicology studies.",
+    "target_organs": "No specific target organs are mentioned in the extracted text.",
+    "noael_value": "No NOAEL (No Observed Adverse Effect Level) value is provided in the extracted text.",
+    "maximum_tolerated_dose": "No Maximum Tolerated Dose (MTD) is provided in the extracted text.",
+    "toxicology_summary": null
+  },
+  "genotoxicity": {
+    "genotoxicity_in_vitro": null,
+    "genotoxicity_in_vivo": null,
+    "genotoxicity_conclusion": null
+  },
+  "carcinogenicity": {
+    "carcinogenicity_studies_conducted": false,
+    "carcinogenicity_results": null
+  },
+  "reproductive_toxicity": {
+    "reproductive_toxicity_studies": false,
+    "reproductive_warnings": null,
+    "developmental_toxicity_warnings": null
+  },
+  "drug_interactions": {
+    "drug_interaction_studies": [],
+    "interacting_drugs": [],
+    "cyp_enzyme_interactions": null,
+    "interaction_mechanism": null,
+    "clinical_significance": null
+  },
+  "contraindications": {
+    "contraindications": [],
+    "contraindication_rationale": null
+  },
+  "special_populations": {
+    "pediatric_use": null,
+    "geriatric_use": null,
+    "hepatic_impairment_guidance": null,
+    "renal_impairment_guidance": null,
+    "pregnancy_category": null,
+    "lactation_guidance": null
+  },
+  "formulation_stability": {
+    "formulation_type": null,
+    "excipients": [],
+    "shelf_life": null,
+    "storage_conditions": null,
+    "reconstitution_instructions": null,
+    "stability_after_reconstitution": null
+  },
+  "semantic_relationships": {
+    "relationships": []
+  },
+  "extraction_metadata": null
+}

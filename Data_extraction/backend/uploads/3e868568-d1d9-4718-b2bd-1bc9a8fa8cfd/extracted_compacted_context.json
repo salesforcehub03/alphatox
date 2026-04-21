@@ -1,0 +1,77 @@
+{
+  "document_summary": "Belinostat is a pan-HDAC inhibitor targeting multiple HDAC isoforms with 94% protein binding and UGT1A1 metabolism; key toxicities include hepatic failure and hematologic AEs; dose reductions from 1000 to 600 mg/m\u00b2 apply with stopping after 2 dose reductions or SAEs.",
+  "drug": "Belinostat, Pan-HDAC inhibitor",
+  "pivotal_study": "Not found",
+  "efficacy_facts": {
+    "ORR": null,
+    "CR": null,
+    "PR": null,
+    "PFS": null,
+    "OS": null,
+    "DOR": null
+  },
+  "safety_facts": {
+    "top_aes": [
+      "Hepatic failure",
+      "Nausea",
+      "Fatigue",
+      "Pyrexia",
+      "Anemia",
+      "Vomiting",
+      "Thrombocytopenia",
+      "Dyspnea",
+      "Neutropenia",
+      "Hypokalemia",
+      "Constipation",
+      "Diarrhea",
+      "Edema Peripheral",
+      "Rash",
+      "Cough",
+      "Chills",
+      "Pruritus",
+      "Blood Lactate Dehydrogenase Increased",
+      "Decreased Appetite",
+      "Headache"
+    ],
+    "grade_3_4_aes": "Grade 3/4 AEs recurring after 2 dose reductions or SAEs led to withdrawal",
+    "hepatotoxicity": "Hepatic failure reported",
+    "qtc": "Not found"
+  },
+  "pk_facts": {
+    "t_half": "Not found",
+    "protein_binding": "94%",
+    "metabolism": "UGT1A1",
+    "auc": "21,057 to 31,358 h\u00b7ng/mL"
+  },
+  "dose_facts": {
+    "dose": "1000 mg/m\u00b2 starting dose",
+    "schedule": "Not found",
+    "reductions": [
+      "1000 mg/m\u00b2 (100% dose)",
+      "800 mg/m\u00b2 (75% dose)",
+      "750 mg/m\u00b2",
+      "600 mg/m\u00b2"
+    ],
+    "toxicity_stopping_criteria": "Withdraw after 2 dose reductions for recurring Grade 3/4 AEs or SAE related to belinostat",
+    "treatment_delay_rules": "ANC <0.5\u00d710\u2079/L \u22657 days in Cycle 1 considered DLT"
+  },
+  "eligibility_thresholds": {
+    "anc": null,
+    "platelets": null,
+    "bilirubin": null,
+    "alt_ast": null
+  },
+  "key_relationships": [
+    "Belinostat INHIBITS HDAC1",
+    "Belinostat INHIBITS HDAC2",
+    "Belinostat INHIBITS HDAC3",
+    "Belinostat INHIBITS HDAC4",
+    "Belinostat INHIBITS HDAC6",
+    "Belinostat INHIBITS HDAC7",
+    "Belinostat INHIBITS HDAC8",
+    "Belinostat INHIBITS HDAC9",
+    "Belinostat METABOLIZED_BY UGT1A1"
+  ],
+  "source_document": "Investigator Brochure",
+  "extraction_version": "2.0"
+}

@@ -1,0 +1,5379 @@
+{
+  "study_metadata": {
+    "study_identifiers": [],
+    "study_phase": null,
+    "study_design": null,
+    "sponsor_information": null,
+    "study_status": null,
+    "study_start_date": null,
+    "study_end_date": null,
+    "participating_countries": [],
+    "study_group_classification": null
+  },
+  "population_characteristics": {
+    "sample_size_n": null,
+    "disease_indication": null,
+    "disease_subtype": null,
+    "population_treatment_status": null,
+    "population_category": null,
+    "median_age": null,
+    "age_range": null,
+    "gender_distribution": null,
+    "ecog_performance_status": null
+  },
+  "dosing_administration": {
+    "route_of_administration": "IV",
+    "dose_level": "1000",
+    "dose_unit": "mg/m²",
+    "dosing_schedule": "Days 1-5",
+    "cycle_length": "21 days",
+    "infusion_duration": "30 minutes",
+    "combination_therapy_drugs": [
+      "carboplatin",
+      "paclitaxel",
+      "5-FU",
+      "bortezomib",
+      "doxorubicin",
+      "idarubicin",
+      "dexamethasone",
+      "5-fluorouracil",
+      "Cyclophosphamide",
+      "Vincristine",
+      "Doxorubicin",
+      "Prednisone",
+      "CHOP"
+    ],
+    "dose_escalation_method": "Open label, dose escalation",
+    "dose_modification_rules": null,
+    "treatment_discontinuation_rules": null,
+    "treatment_exposure_duration": "Not Found",
+    "number_of_treatment_cycles": {
+      "median": "6",
+      "range": "Up to 8 cycles"
+    },
+    "total_patients_exposed": 594
+  },
+  "safety_data": {
+    "adverse_events": [
+      {
+        "adverse_event_preferred_term": "Hepatic failure",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 54,
+        "adverse_event_percentage": "41.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 48,
+        "adverse_event_percentage": "37.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 7,
+          "percentage": "5.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 47,
+        "adverse_event_percentage": "36.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 41,
+        "adverse_event_percentage": "31.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 15,
+          "percentage": "11.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 37,
+        "adverse_event_percentage": "28.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 10,
+          "percentage": "7.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 9,
+          "percentage": "7.0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 8,
+          "percentage": "6.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hypokalemia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 7,
+          "percentage": "5.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 55,
+        "adverse_event_percentage": "42.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 47,
+        "adverse_event_percentage": "36.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 37,
+        "adverse_event_percentage": "28.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Constipation",
+        "adverse_event_patient_count": 30,
+        "adverse_event_percentage": "23.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": 29,
+        "adverse_event_percentage": "22.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 9,
+          "percentage": "7.0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 28,
+        "adverse_event_percentage": "21.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Edema Peripheral",
+        "adverse_event_patient_count": 27,
+        "adverse_event_percentage": "20.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Rash",
+        "adverse_event_patient_count": 26,
+        "adverse_event_percentage": "20.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Cough",
+        "adverse_event_patient_count": 25,
+        "adverse_event_percentage": "19.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Chills",
+        "adverse_event_patient_count": 21,
+        "adverse_event_percentage": "16.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pruritus",
+        "adverse_event_patient_count": 21,
+        "adverse_event_percentage": "16.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "3.1%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": 21,
+        "adverse_event_percentage": "16.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 10,
+          "percentage": "7.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Blood Lactate Dehydrogenase Increased",
+        "adverse_event_patient_count": 20,
+        "adverse_event_percentage": "15.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Decreased Appetite",
+        "adverse_event_patient_count": 20,
+        "adverse_event_percentage": "15.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Headache",
+        "adverse_event_patient_count": 19,
+        "adverse_event_percentage": "14.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Infusion Site Pain",
+        "adverse_event_patient_count": 18,
+        "adverse_event_percentage": "14.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hypokalemia",
+        "adverse_event_patient_count": 17,
+        "adverse_event_percentage": "13.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 7,
+          "percentage": "5.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Electrocardiogram QT Prolonged",
+        "adverse_event_patient_count": 15,
+        "adverse_event_percentage": "11.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 5,
+          "percentage": "3.9%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Abdominal Pain",
+        "adverse_event_patient_count": 14,
+        "adverse_event_percentage": "10.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hypotension",
+        "adverse_event_patient_count": 14,
+        "adverse_event_percentage": "10.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "3.1%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dizziness",
+        "adverse_event_patient_count": 13,
+        "adverse_event_percentage": "10.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Leukopenia",
+        "adverse_event_patient_count": 13,
+        "adverse_event_percentage": "10.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": 13,
+        "adverse_event_percentage": "10.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 8,
+          "percentage": "6.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 50,
+        "adverse_event_percentage": "38.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 37,
+        "adverse_event_percentage": "28.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "3.1%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 31,
+        "adverse_event_percentage": "24.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 17,
+        "adverse_event_percentage": "13.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 16,
+        "adverse_event_percentage": "12.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 7,
+          "percentage": "5.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Infusion Site Pain",
+        "adverse_event_patient_count": 16,
+        "adverse_event_percentage": "12.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 15,
+        "adverse_event_percentage": "11.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": 14,
+        "adverse_event_percentage": "10.9%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 6,
+          "percentage": "4.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Electrocardiogram QT Prolonged",
+        "adverse_event_patient_count": 13,
+        "adverse_event_percentage": "10.1%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 5,
+          "percentage": "3.9%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Rash",
+        "adverse_event_patient_count": 11,
+        "adverse_event_percentage": "8.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Decreased Appetite",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "7.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Phlebitis",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "7.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Chills",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Constipation",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Flushing",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dizziness",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "6.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "6.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "6.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 6,
+          "percentage": "4.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Leukopenia",
+        "adverse_event_patient_count": 7,
+        "adverse_event_percentage": "5.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 1
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 1
+      },
+      {
+        "adverse_event_preferred_term": "Febrile Neutropenia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 1
+      },
+      {
+        "adverse_event_preferred_term": "Multi-Organ Failure",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 1
+      },
+      {
+        "adverse_event_preferred_term": "Pneumonia",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "7.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 1
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 2
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile neutropenia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Multi-organ failure",
+        "adverse_event_patient_count": 0,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pneumonia",
+        "adverse_event_patient_count": 0,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "73.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "48.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "48.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Constipation",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "39.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "30.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "26.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 127,
+        "adverse_event_percentage": "73.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 5,
+          "percentage": "2.9%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 84,
+        "adverse_event_percentage": "48.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 10,
+          "percentage": "5.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 83,
+        "adverse_event_percentage": "48.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Constipation",
+        "adverse_event_patient_count": 69,
+        "adverse_event_percentage": "39.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 53,
+        "adverse_event_percentage": "30.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 45,
+        "adverse_event_percentage": "26.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": 41,
+        "adverse_event_percentage": "23.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 6,
+          "percentage": "3.5%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Cough",
+        "adverse_event_patient_count": 37,
+        "adverse_event_percentage": "21.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": null
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 36,
+        "adverse_event_percentage": "20.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 6,
+          "percentage": "3.5%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Cough",
+        "adverse_event_patient_count": 37,
+        "adverse_event_percentage": "21.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Headache",
+        "adverse_event_patient_count": 31,
+        "adverse_event_percentage": "17.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anorexia",
+        "adverse_event_patient_count": 30,
+        "adverse_event_percentage": "17.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Edema Peripheral",
+        "adverse_event_patient_count": 27,
+        "adverse_event_percentage": "15.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Back Pain",
+        "adverse_event_patient_count": 25,
+        "adverse_event_percentage": "14.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pain In Extremity",
+        "adverse_event_patient_count": 21,
+        "adverse_event_percentage": "12.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Rash",
+        "adverse_event_patient_count": 17,
+        "adverse_event_percentage": "9.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": 12,
+        "adverse_event_percentage": "6.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 5,
+          "percentage": "2.9%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Blood Creatinine Increased",
+        "adverse_event_patient_count": 11,
+        "adverse_event_percentage": "6.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dry Mouth",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "5.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hypertension",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "5.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Decreased Appetite",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "5.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dysgeusia",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "5.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Peripheral Sensory Neuropathy",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "4.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Weight Decreased",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "1.7%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Alopecia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": "0%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Weight Decreased",
+        "adverse_event_patient_count": 36,
+        "adverse_event_percentage": "30.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Alopecia",
+        "adverse_event_patient_count": 101,
+        "adverse_event_percentage": "44.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neuropathy Peripheral",
+        "adverse_event_patient_count": 22,
+        "adverse_event_percentage": "18.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Stomatitis",
+        "adverse_event_patient_count": 27,
+        "adverse_event_percentage": "11.9%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dizziness",
+        "adverse_event_patient_count": 55,
+        "adverse_event_percentage": "24.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutrophil Count Decreased",
+        "adverse_event_patient_count": 16,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pruritus",
+        "adverse_event_patient_count": 17,
+        "adverse_event_percentage": "7.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Upper Respiratory Tract Infection",
+        "adverse_event_patient_count": 11,
+        "adverse_event_percentage": "4.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "White Blood Cell Count Decreased",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "4.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "64.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "42.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "27.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "18.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Flushing",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "15.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 111,
+        "adverse_event_percentage": "64.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 74,
+        "adverse_event_percentage": "42.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 48,
+        "adverse_event_percentage": "27.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 32,
+        "adverse_event_percentage": "18.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Flushing",
+        "adverse_event_patient_count": 26,
+        "adverse_event_percentage": "15.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": null
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Constipation",
+        "adverse_event_patient_count": 22,
+        "adverse_event_percentage": "12.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anorexia",
+        "adverse_event_patient_count": 10,
+        "adverse_event_percentage": "5.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": null
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dysgeusia",
+        "adverse_event_patient_count": 9,
+        "adverse_event_percentage": "5.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": null
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "4.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Rash",
+        "adverse_event_patient_count": 7,
+        "adverse_event_percentage": "4.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": 6,
+        "adverse_event_percentage": "3.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "1.2%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Blood Creatinine Increased",
+        "adverse_event_patient_count": 5,
+        "adverse_event_percentage": "2.9%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 0,
+          "percentage": null
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hemoglobin Decreased",
+        "adverse_event_patient_count": 5,
+        "adverse_event_percentage": "2.9%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dehydration",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "3.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": 32,
+        "adverse_event_percentage": "14.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 28,
+          "percentage": "12.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Weight Decreased",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "1.8%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Alopecia",
+        "adverse_event_patient_count": 67,
+        "adverse_event_percentage": "29.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neuropathy Peripheral",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.4%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Stomatitis",
+        "adverse_event_patient_count": 16,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "0.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dysphonia",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "0.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutrophil Count Decreased",
+        "adverse_event_patient_count": 14,
+        "adverse_event_percentage": "6.2%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 12,
+          "percentage": "5.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile Neutropenia",
+        "adverse_event_patient_count": 7,
+        "adverse_event_percentage": "3.1%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Platelet Count Decreased",
+        "adverse_event_patient_count": 17,
+        "adverse_event_percentage": "7.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "1.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Upper Respiratory Tract Infection",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "0.9%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "White Blood Cell Count Decreased",
+        "adverse_event_patient_count": 8,
+        "adverse_event_percentage": "3.5%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 6,
+          "percentage": "2.6%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 15,
+        "adverse_event_percentage": "6.6%",
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "5.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Disease progression",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "4.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "9.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile neutropenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "7.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "4.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "13.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "1.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile neutropenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "2.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "13.0%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Disease Progression",
+        "adverse_event_patient_count": 0,
+        "adverse_event_percentage": "Not Found",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pneumonia",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "2.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Infection",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Blood Creatinine Increased",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dehydration",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile Neutropenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": "Not Found",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dehydration",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "2.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Febrile Neutropenia",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "17.4%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pulmonary Embolism",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Drug Hypersensitivity",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "2.4%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "4.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neutropenia",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "1.8%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "8.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hyponatremia",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "2.5%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "4.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dizziness",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Gastric Hemorrhage",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Hematuria",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Rectal Hemorrhage",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Respiratory Failure",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Proctalgia",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Skin Infection",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Small Intestinal Performation",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Syncope",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "4.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": 5,
+        "adverse_event_percentage": "2.9%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 4
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 3
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 4,
+        "adverse_event_percentage": "2.3%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": 3
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "1.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": 3,
+        "adverse_event_percentage": "1.7%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 4,
+          "percentage": "2.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Dyspnea",
+        "adverse_event_patient_count": 1,
+        "adverse_event_percentage": "0.6%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 3,
+          "percentage": "1.7%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Diarrhea",
+        "adverse_event_patient_count": 2,
+        "adverse_event_percentage": "1.2%",
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "4.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Neuropathy Peripheral",
+        "adverse_event_patient_count": 0,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 2,
+          "percentage": "4.8%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Respiratory Failure",
+        "adverse_event_patient_count": 0,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "4.3%"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pneumonia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Pyrexia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Infection",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Increased creatinine",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Multi-organ failure",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Tumor lysis syndrome",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": {
+          "count": 1,
+          "percentage": "Not Found"
+        },
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Ventricular fibrillation",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": true,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Fatigue",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Nausea",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Vomiting",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": true,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Thrombocytopenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Leukopenia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      },
+      {
+        "adverse_event_preferred_term": "Anemia",
+        "adverse_event_patient_count": null,
+        "adverse_event_percentage": null,
+        "treatment_emergent_ae_flag": false,
+        "serious_adverse_event_flag": false,
+        "grade_3_4_ae_frequency": null,
+        "ae_related_discontinuation_count": null
+      }
+    ],
+    "death_count": 22,
+    "qtc_interval_change": "Prolongation of QTc interval >500 msec (local read)",
+    "cardiac_safety_interpretation": "Belinostat had no clinically relevant effect on QTcF duration or cardiac repolarization.",
+    "hepatotoxicity_warning": "Among deaths due to AEs, all were considered not related to belinostat except for 1 death associated with hepatic failure (Patient CLN19-154-001).",
+    "lft_monitoring_requirements": "Monitor liver function tests before treatment and before the start of each cycle.",
+    "grade_3_4_overall_rate": "60.5%",
+    "serious_adverse_event_rate": "47.3%",
+    "discontinuation_due_to_ae_rate": "19.4%",
+    "key_findings": "QTc interval prolongation >500 msec led to dose adjustments or permanent discontinuation of belinostat treatment. The CLN-5 study explored the safety and pharmacokinetics of belinostat in combination with bortezomib for relapsed/refractory multiple myeloma."
+  },
+  "efficacy_outcomes": {
+    "objective_response_rate": null,
+    "complete_response_count": null,
+    "complete_response_rate": null,
+    "partial_response_count": null,
+    "partial_response_rate": null,
+    "stable_disease_mention": false
+  },
+  "clinical_studies_data": {
+    "clinical_studies": [
+      {
+        "study_id": "CLN-4",
+        "study_phase": "Phase 1",
+        "patient_group": "Advanced solid tumors",
+        "n_patients": 35,
+        "indication": "Advanced solid tumors",
+        "dose_level": "300, 600, 1,000 mg/m2 30-min IV, Day 1-5 (q21 days)",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Study conducted in the US; combination with 5-fluorouracil; completed on 10-Mar-2008"
+      },
+      {
+        "study_id": "CLN-16",
+        "study_phase": "Phase 2",
+        "patient_group": "Relapsed/refractory multiple myeloma",
+        "n_patients": 4,
+        "indication": "Multiple Myeloma",
+        "dose_level": "600 mg/m2 30-min IV, Day 1-5 (q21 days) (bortezomib)",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Study completed between 20-Mar-2007 and 11-Jun-2007"
+      },
+      {
+        "study_id": "SPI-BEL-1014",
+        "study_phase": "Phase 1/2",
+        "patient_group": "Stage IV NSCLC (Chemotherapy-naive)",
+        "n_patients": 23,
+        "indication": "Non-Small Cell Lung Cancer (NSCLC)",
+        "dose_level": "Belinostat starting dose level of 1000 mg/m2 plus carboplatin (AUC 6) and paclitaxel 200 mg/m2",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Study completed between 02-Mar-2011 and 04-May-2015"
+      },
+      {
+        "study_id": "CLN-9",
+        "study_phase": "Phase 1",
+        "patient_group": "Advanced solid tumors or lymphoma",
+        "n_patients": 120,
+        "indication": "Advanced Malignancies",
+        "dose_level": "250 mg/day to 2,000 mg/day (oral belinostat)",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Conducted in the US and Europe; dose escalation study"
+      },
+      {
+        "study_id": "TT20",
+        "study_phase": "Not Found",
+        "patient_group": "Advanced malignancies (oral belinostat replacement for IV doses)",
+        "n_patients": 15,
+        "indication": "Advanced Malignancies",
+        "dose_level": "Oral belinostat as replacement for IV doses",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Oral belinostat explored as replacement for IV doses"
+      },
+      {
+        "study_id": "CLN-17",
+        "study_phase": "Not Found",
+        "patient_group": "Advanced malignancies (IV and oral belinostat combination)",
+        "n_patients": 42,
+        "indication": "Advanced Malignancies",
+        "dose_level": "3 days IV and 2 days oral belinostat with oral maintenance phase",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Combination of IV and oral belinostat with oral maintenance phase"
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": "Not Found",
+        "patient_group": "Solid Tumors Overall",
+        "n_patients": "Not Found",
+        "indication": "Solid Tumors",
+        "dose_level": "600 mg/m2 belinostat + carboplatin AUC 5 + paclitaxel NA",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Dose escalation scheme for Part A included belinostat 600 mg/m2 Days 1-5."
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": "Not Found",
+        "patient_group": "Solid Tumors Overall",
+        "n_patients": "Not Found",
+        "indication": "Solid Tumors",
+        "dose_level": "600 mg/m2 belinostat + carboplatin NA + paclitaxel 175 mg/m2",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Dose escalation scheme for Part A included belinostat 600 mg/m2 Days 1-5."
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": "Not Found",
+        "patient_group": "Solid Tumors Overall",
+        "n_patients": "Not Found",
+        "indication": "Solid Tumors",
+        "dose_level": "600 mg/m2 belinostat + carboplatin AUC 5 + paclitaxel 175 mg/m2",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Dose escalation scheme for Part A included belinostat 600 mg/m2 Days 1-5."
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": "Not Found",
+        "patient_group": "Solid Tumors Overall",
+        "n_patients": "Not Found",
+        "indication": "Solid Tumors",
+        "dose_level": "800 mg/m2 belinostat + carboplatin AUC 5 + paclitaxel 175 mg/m2",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "Dose escalation scheme for Part A included belinostat 800 mg/m2 Days 1-5."
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": "Not Found",
+        "patient_group": "Solid Tumors Overall",
+        "n_patients": "Not Found",
+        "indication": "Solid Tumors",
+        "dose_level": "1000 mg/m2 belinostat + carboplatin AUC 5 + paclitaxel 175 mg/m2",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "MTD was determined to be belinostat 1000 mg/m2 + carboplatin AUC 5 + paclitaxel 175 mg/m2."
+      },
+      {
+        "study_id": "SPI-BEL-1014",
+        "study_phase": "Phase 1/2",
+        "patient_group": "Stage IV M1a or M1b NSCLC",
+        "n_patients": null,
+        "indication": "NSCLC",
+        "dose_level": "Belinostat Days 1-5 + Carboplatin AUC 6 + Paclitaxel 200 mg/m2 Day 3",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "Not Found",
+        "top_aes": [],
+        "discontinuation_rate": "Not Found",
+        "notes": "MTD defined as fewer than 2 of 6 patients experiencing DLTs during Cycle 1."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "Group 1",
+        "n_patients": 129,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Efficacy analyses were based on 120 patients with confirmed PTCL diagnoses. Majority of patients were White (86%), ECOG 0-1 (78.3%), and had Stage III-IV disease (85%)."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "Overall",
+        "n_patients": 129,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": "26%",
+        "cr_rate": "11%",
+        "pr_rate": "15%",
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": "13.6 months",
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "ECOG performance status distribution and subgroup ORR analysis provided."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "<65 years",
+        "n_patients": 67,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": "16.4%",
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Subgroup analysis for patients <65 years."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "≥65 years",
+        "n_patients": 62,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": "35.6%",
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Subgroup analysis for patients ≥65 years."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "AITL",
+        "n_patients": null,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": "45.5%",
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Subgroup analysis for AITL subtype."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": null,
+        "patient_group": "PTCL-NOS",
+        "n_patients": null,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": "23.4%",
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Subgroup analysis for PTCL-NOS subtype."
+      },
+      {
+        "study_id": "CLN-19",
+        "study_phase": "Not Found",
+        "patient_group": "Group 1",
+        "n_patients": 129,
+        "indication": "PTCL",
+        "dose_level": "Not Found",
+        "gender": "Not Found",
+        "orr": "Not Found",
+        "cr_rate": "Not Found",
+        "pr_rate": "Not Found",
+        "median_pfs": "Not Found",
+        "median_os": "Not Found",
+        "median_dor": "Not Found",
+        "pk_cmax": "Not Found",
+        "pk_auc": "Not Found",
+        "pk_t_half": "Not Found",
+        "grade_3_4_rate": "60.5%",
+        "top_aes": [
+          "Decreased red blood cells 93.6%",
+          "Decreased hemoglobin 91.5%",
+          "Decreased lymphocytes 83.6%",
+          "Increased glucose 86.7%",
+          "Decreased albumin 59.7%"
+        ],
+        "discontinuation_rate": "Not Found",
+        "notes": "Most patients (87%) received the prescribed dose for the duration of treatment; 7 patients remained on therapy at the time of NDA submission."
+      },
+      {
+        "study_id": "Group 2",
+        "study_phase": null,
+        "patient_group": "Belinostat monotherapy",
+        "n_patients": 173,
+        "indication": "Advanced malignancies",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Most patients were white (85.0%), males (60.7%), aged <65 years (53.8%), with ECOG performance status of 0 (30.1%) or 1 (54.9%)."
+      },
+      {
+        "study_id": "Group 3",
+        "study_phase": null,
+        "patient_group": "BelCAP combination therapy",
+        "n_patients": 42,
+        "indication": "Carcinoma of unknown primary",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Most patients were white (92.9%), females (54.8%), aged <65 years (64.3%), with ECOG performance status of 0 (40.5%) or 1 (50.0%)."
+      },
+      {
+        "study_id": "Group 4",
+        "study_phase": null,
+        "patient_group": "Belinostat combination therapy",
+        "n_patients": 227,
+        "indication": "Advanced malignancies",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Most patients were white (92.5%), males (50.7%), aged <65 years (59.0%), with ECOG performance status of 0 (41.9%) or 1 (41.0%)."
+      },
+      {
+        "study_id": "Group 5",
+        "study_phase": null,
+        "patient_group": "Oral belinostat monotherapy",
+        "n_patients": 120,
+        "indication": "Advanced malignancies",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Most patients were white (81.7%), males (66.7%), aged <65 years (69.2%), with ECOG performance status of 0 (13.3%) or 1 (75.0%)."
+      },
+      {
+        "study_id": "Group 6",
+        "study_phase": null,
+        "patient_group": "Belinostat IV CHOP",
+        "n_patients": 23,
+        "indication": "Advanced malignancies",
+        "dose_level": null,
+        "gender": "Both",
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Most patients were white (65.2%), males (65.2%), aged <65 years (56.2%), with missing ECOG performance status data."
+      },
+      {
+        "study_id": "Group 2",
+        "study_phase": null,
+        "patient_group": null,
+        "n_patients": 173,
+        "indication": null,
+        "dose_level": null,
+        "gender": null,
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": "52.0%",
+        "top_aes": [],
+        "discontinuation_rate": "30.1%",
+        "notes": "Data extracted from Table 17."
+      },
+      {
+        "study_id": "Group 3 BelCAPa",
+        "study_phase": null,
+        "patient_group": null,
+        "n_patients": 42,
+        "indication": null,
+        "dose_level": null,
+        "gender": null,
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": "92.9%",
+        "top_aes": [],
+        "discontinuation_rate": "23.8%",
+        "notes": "Data extracted from Table 17."
+      },
+      {
+        "study_id": "Group 4",
+        "study_phase": null,
+        "patient_group": null,
+        "n_patients": 227,
+        "indication": null,
+        "dose_level": null,
+        "gender": null,
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": "82.4%",
+        "top_aes": [],
+        "discontinuation_rate": "16.7%",
+        "notes": "Data extracted from Table 17."
+      },
+      {
+        "study_id": "Group 5",
+        "study_phase": null,
+        "patient_group": null,
+        "n_patients": 120,
+        "indication": null,
+        "dose_level": null,
+        "gender": null,
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": "59.2%",
+        "top_aes": [],
+        "discontinuation_rate": "29.2%",
+        "notes": "Data extracted from Table 17."
+      },
+      {
+        "study_id": "Group 6",
+        "study_phase": null,
+        "patient_group": null,
+        "n_patients": 23,
+        "indication": null,
+        "dose_level": null,
+        "gender": null,
+        "orr": null,
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": "73.9%",
+        "top_aes": [],
+        "discontinuation_rate": "4.3%",
+        "notes": "Data extracted from Table 17."
+      },
+      {
+        "study_id": "Not Found",
+        "study_phase": null,
+        "patient_group": "Geriatric (≥65 years, ≥75 years)",
+        "n_patients": 62,
+        "indication": "PTCL",
+        "dose_level": null,
+        "gender": "Not Found",
+        "orr": "36% (≥65 years), 16% (<65 years)",
+        "cr_rate": null,
+        "pr_rate": null,
+        "median_pfs": null,
+        "median_os": null,
+        "median_dor": null,
+        "pk_cmax": null,
+        "pk_auc": null,
+        "pk_t_half": null,
+        "grade_3_4_rate": null,
+        "top_aes": [],
+        "discontinuation_rate": null,
+        "notes": "Patients ≥65 years had higher response rates than <65 years; no meaningful differences in serious adverse reactions based on age."
+      }
+    ],
+    "stable_disease_rate": null,
+    "median_time_to_response": null,
+    "median_duration_of_response": null,
+    "median_pfs": null,
+    "median_os": null,
+    "subgroup_efficacy_comparison": null,
+    "confidence_intervals_efficacy": null
+  },
+  "pharmacokinetics": {
+    "pk_objectives_narrative": null,
+    "auc_value": "21,057 to 31,358 h·ng/mL",
+    "cmax_value": null,
+    "elimination_half_life": null,
+    "plasma_protein_binding": "94%",
+    "clearance_total": null,
+    "volume_of_distribution": "Approaches total body water",
+    "metabolism_pathway": "UGT1A1",
+    "pk_species": null,
+    "alp_alkaline_phosphatase": null,
+    "tc_total_cholesterol": null,
+    "tg_triglycerides": null,
+    "pl_phospholipids": null,
+    "tbil_total_bilirubin": null,
+    "dbil_direct_bilirubin": null,
+    "glc_glucose": null,
+    "bun_blood_urea_nitrogen": null,
+    "cre_creatinine": null,
+    "na_sodium": null,
+    "alt_alanine_aminotransferase": null,
+    "ast_aspartate_aminotransferase": null,
+    "ldh_lactate_dehydrogenase": null,
+    "gtp_gamma_glutamyl_transpeptidase": null,
+    "pk_data_points": [
+      {
+        "species": "Human",
+        "gender": null,
+        "dose_level": null,
+        "route": "IV",
+        "study_id": null,
+        "cmax": "Dose-proportional",
+        "auc": "Dose-proportional",
+        "t_half": "1 hour",
+        "clearance": null,
+        "vd": null,
+        "tmax": null,
+        "protein_binding": null,
+        "metabolism": "UGT1A1",
+        "notes": "Plasma levels declined rapidly to sub-pharmacological concentrations."
+      },
+      {
+        "species": "Animal",
+        "gender": null,
+        "dose_level": null,
+        "route": null,
+        "study_id": null,
+        "cmax": null,
+        "auc": null,
+        "t_half": null,
+        "clearance": null,
+        "vd": null,
+        "tmax": null,
+        "protein_binding": null,
+        "metabolism": null,
+        "notes": "Excreted both by renal and fecal routes."
+      },
+      {
+        "species": "Human",
+        "dose_level": "1000 mg/m²",
+        "route": "IV",
+        "study_id": "Not Found",
+        "cmax": "Not Found",
+        "auc": "21057-31358 h·ng/mL",
+        "t_half": "1.1 hours",
+        "clearance": "1240 mL/min",
+        "vd": "Not Found",
+        "protein_binding": "92.9%-95.8%",
+        "metabolism": "UGT1A1 glucuronidation",
+        "notes": "Clearance approximates hepatic blood flow; high hepatic extraction."
+      },
+      {
+        "species": "Human",
+        "study_id": "CLN-19",
+        "notes": "Population PK model developed using data from 7 clinical studies including CLN-19. Covariates like height showed minimal impact on clearance variability."
+      }
+    ],
+    "pk_linearity": "Dose-proportional",
+    "renal_excretion": "Excreted both by renal and fecal routes in animals",
+    "alt_baseline": "Not Found",
+    "ast_baseline": "Not Found",
+    "bilirubin_baseline": "Not Found"
+  },
+  "eligibility_criteria": {
+    "eligibility_anc_threshold": null,
+    "eligibility_platelet_threshold": null,
+    "eligibility_creatinine_clearance": null,
+    "eligibility_bilirubin_threshold": null,
+    "eligibility_alt_ast_threshold": null,
+    "hepatic_impairment_exclusion": null
+  },
+  "treatment_management": {
+    "toxicity_stopping_criteria": "Patients with Grade 3 or 4 AEs recurring after 2 dose reductions or experiencing a serious AE (SAE) related to belinostat treatment were withdrawn from the study.",
+    "dose_reduction_schedule": [
+      "1000 mg/m²",
+      "750 mg/m²",
+      "Not Found",
+      "100% dose",
+      "75% dose (25% reduction)",
+      "800 mg/m²",
+      "600 mg/m²"
+    ],
+    "treatment_delay_rules": "Patients experiencing ANC <0.5×10⁹/L lasting for ≥7 days during Cycle 1 were considered to have experienced a dose limiting toxicity (DLT).",
+    "supportive_care_requirements": [
+      "Oral dexamethasone, 40 mg daily on Days 2-5 and Days 10-13"
+    ],
+    "dose_modification_rules": "A maximum of 2 dose reductions by 25% due to toxicity were allowed.",
+    "treatment_discontinuation_rules": "Patients with Grade 3 or 4 AEs recurring after 2 dose reductions or experiencing a serious AE (SAE) related to belinostat treatment were withdrawn from the study."
+  },
+  "mechanism_of_action": {
+    "mechanism_description": "Histone deacetylase (HDAC) inhibitor that alters acetylation levels of histone and non-histone proteins, influencing chromatin accessibility and gene transcription.",
+    "molecular_targets": [
+      "HDAC Class I",
+      "HDAC Class II",
+      "HDAC1",
+      "HDAC2",
+      "HDAC3",
+      "HDAC8",
+      "HDAC4",
+      "HDAC7",
+      "HDAC9",
+      "HDAC6"
+    ],
+    "cellular_effects": "Alters acetylation levels of histone and non-histone proteins, influencing chromatin accessibility and gene transcription.",
+    "drug_class": "Pan HDAC inhibitor"
+  },
+  "preclinical_toxicology": {
+    "single_dose_toxicity": {
+      "summary": "Single dose studies were conducted in rats and dogs to evaluate the toxicity profile of Belinostat. Specific dose levels and observed toxic effects are not detailed in the provided text."
+    },
+    "repeat_dose_toxicity": {
+      "summary": "Repeat dose studies were conducted in rats and dogs to assess the chronic toxicity of Belinostat. Specific dose levels, duration, and observed toxic effects are not detailed in the provided text."
+    },
+    "toxicity_species": [
+      "Rats",
+      "Dogs"
+    ],
+    "target_organs": "Not specified in the provided text.",
+    "noael_value": "Not specified in the provided text.",
+    "maximum_tolerated_dose": "Not specified in the provided text.",
+    "toxicology_summary": "Belinostat does not significantly affect cardiovascular or respiratory parameters in dogs and shows no CNS effects in rats. PK studies indicate rapid plasma clearance and slight accumulation after repeated dosing.",
+    "animal_studies": [
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "Safety pharmacology",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "0.45 to 1.61 hours",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "7, 8, 9"
+      },
+      {
+        "species": "Rat",
+        "gender": "Both",
+        "study_type": "Safety pharmacology (Irwin screen test)",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "0.35 to 1.23 hours",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "10"
+      },
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "PK",
+        "dose_level": "10-90 mg/kg",
+        "route": "IV",
+        "duration": "Single and repeated dosing",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "0.45 to 1.61 hours",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Male",
+        "study_type": "PK",
+        "dose_level": "3-100 mg/kg",
+        "route": "IV",
+        "duration": "Single and repeated dosing",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "0.35 to 1.23 hours",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Female",
+        "study_type": "PK",
+        "dose_level": "3-100 mg/kg",
+        "route": "IV",
+        "duration": "Single and repeated dosing",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "0.35 to 1.23 hours",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Distribution",
+        "dose_level": "Radiolabelled belinostat",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Gastro-intestinal tract (mucosal layers)"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Distribution",
+        "dose_level": "Radiolabelled belinostat",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Gastro-intestinal tract (mucosal layers)"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Excretion",
+        "dose_level": "Radiolabelled belinostat",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Excretion",
+        "dose_level": "Radiolabelled belinostat",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Both",
+        "study_type": "Single-dose",
+        "dose_level": "100 mg/kg",
+        "route": "IV",
+        "duration": "Single dose",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "100 mg/kg",
+        "loael": "200 mg/kg",
+        "target_organs": [],
+        "adverse_findings": [
+          "Mortality at doses ≥200 mg/kg"
+        ],
+        "mortality": "Observed at 200 and 250 mg/kg",
+        "reversibility": "Not Found",
+        "study_id_reference": "Formulation bridging study (12)"
+      },
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "Single-dose",
+        "dose_level": "2.0 mg/kg/h",
+        "route": "IV infusion",
+        "duration": "24-72 hours",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "2.0 mg/kg/h",
+        "target_organs": [],
+        "adverse_findings": [
+          "Intolerance at doses >2.0 mg/kg/h"
+        ],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "Repeat-dose (IV)",
+        "dose_level": "10 mg/kg/day",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "10 mg/kg/day",
+        "loael": "Not Found",
+        "target_organs": [
+          "GI tract"
+        ],
+        "adverse_findings": [
+          "Vomiting",
+          "Liquid feces"
+        ],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "Repeat-dose (IV)",
+        "dose_level": "50 mg/kg/day",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "50 mg/kg/day",
+        "target_organs": [
+          "Lymphoid tissue",
+          "Testis"
+        ],
+        "adverse_findings": [
+          "Reversible lymphoid atrophy",
+          "Delayed testicular maturation (irreversible)"
+        ],
+        "mortality": "Not Found",
+        "reversibility": "Partially reversible",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Both",
+        "study_type": "Repeat-dose (IV)",
+        "dose_level": "100 mg/kg/day",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "100 mg/kg/day",
+        "target_organs": [
+          "Thymus"
+        ],
+        "adverse_findings": [
+          "Reversible thymic atrophy"
+        ],
+        "mortality": "Not Found",
+        "reversibility": "Reversible",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Female",
+        "study_type": "Repeat-dose (Oral BID)",
+        "dose_level": "200 mg/kg/day",
+        "route": "PO",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "200 mg/kg/day",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "None",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Male",
+        "study_type": "Repeat-dose (Oral BID)",
+        "dose_level": "250 mg/kg/day",
+        "route": "PO",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "250 mg/kg/day",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "None",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Dog",
+        "gender": "Both",
+        "study_type": "Repeat-dose (Oral BID)",
+        "dose_level": "70 mg/kg/day",
+        "route": "PO",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "70 mg/kg/day",
+        "target_organs": [
+          "GI tract"
+        ],
+        "adverse_findings": [
+          "Pronounced GI effects"
+        ],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Repeat-dose",
+        "dose_level": "200/250 mg/kg/day",
+        "route": "Oral (gavage)",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "200/250 mg/kg/day",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "No treatment-related mortality",
+        "reversibility": "Not Found",
+        "study_id_reference": "16"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Repeat-dose",
+        "dose_level": "10 mg/kg/day",
+        "route": "Oral (capsule)",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "10 mg/kg/day",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "17"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Repeat-dose",
+        "dose_level": "50 mg/kg/day",
+        "route": "Oral (capsule)",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "50 mg/kg/day",
+        "target_organs": [
+          "GI tract"
+        ],
+        "adverse_findings": [
+          "GI mucosal ulceration",
+          "Deteriorating clinical condition"
+        ],
+        "mortality": "Mortality observed",
+        "reversibility": "Not Found",
+        "study_id_reference": "17"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Repeat-dose",
+        "dose_level": "70 mg/kg/day",
+        "route": "Oral (capsule)",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "70 mg/kg/day",
+        "target_organs": [
+          "GI tract"
+        ],
+        "adverse_findings": [
+          "GI mucosal ulceration",
+          "Deteriorating clinical condition"
+        ],
+        "mortality": "Mortality observed",
+        "reversibility": "Not Found",
+        "study_id_reference": "17"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Leukemia"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "(22)"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Leukemia",
+          "Colon"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "(21, 22)"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Leukemia",
+          "Ovarian"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "(21, 22, 32, 33)"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Leukemia"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "(21, 22)"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Leukemia",
+          "Kidney"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "(21, 22)"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "In vivo",
+        "dose_level": "Not Found",
+        "route": "IP",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [
+          "Sarcoma"
+        ],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "Not Found"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Dose range finding (14-day)",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "14 days",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "981-024"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Maximum Tolerated Dose (MTD)",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "1535-05001"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Cyclic dosing (24-week)",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "24 weeks",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "2525-013"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Cyclic dosing (24-week)",
+        "dose_level": "Not Found",
+        "route": "IV",
+        "duration": "24 weeks",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "2525-001"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Oral toxicity (4-week)",
+        "dose_level": "Not Found",
+        "route": "PO (gavage)",
+        "duration": "4 weeks",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "HCH0003"
+      },
+      {
+        "species": "Dog",
+        "gender": "Not Found",
+        "study_type": "Oral toxicity (4-week)",
+        "dose_level": "Not Found",
+        "route": "PO (capsule)",
+        "duration": "4 weeks",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "HCH0002"
+      },
+      {
+        "species": "Rat",
+        "gender": "Not Found",
+        "study_type": "Micronucleus induction",
+        "dose_level": "Not Found",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "2525-005"
+      },
+      {
+        "species": "Not Found",
+        "gender": "Not Found",
+        "study_type": "Reverse mutation (Ames test)",
+        "dose_level": "Not Found",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "1981-018"
+      },
+      {
+        "species": "Mouse",
+        "gender": "Not Found",
+        "study_type": "Mutation assay (MLA)",
+        "dose_level": "Not Found",
+        "route": "Not Found",
+        "duration": "Not Found",
+        "cmax": "Not Found",
+        "auc": "Not Found",
+        "t_half": "Not Found",
+        "noael": "Not Found",
+        "loael": "Not Found",
+        "target_organs": [],
+        "adverse_findings": [],
+        "mortality": "Not Found",
+        "reversibility": "Not Found",
+        "study_id_reference": "1981-022"
+      }
+    ],
+    "overall_target_organs": [
+      "Gastro-intestinal tract",
+      "Gastrointestinal system",
+      "Hematopoietic system",
+      "Immune system",
+      "Genitourinary system",
+      "Dermal system",
+      "Thymus",
+      "Testis",
+      "GI tract",
+      "Lymphoid tissue",
+      "Leukemia",
+      "Colon",
+      "Ovarian",
+      "Kidney",
+      "Sarcoma"
+    ]
+  },
+  "genotoxicity": {
+    "genotoxicity_in_vitro": "Genotoxic in bacterial cells and murine lymphoma cells",
+    "genotoxicity_in_vivo": "No clastogenicity in rat bone marrow micronucleus assay",
+    "genotoxicity_conclusion": "Genotoxic"
+  },
+  "carcinogenicity": {
+    "carcinogenicity_studies_conducted": false,
+    "carcinogenicity_results": "Carcinogenicity has not been assessed for belinostat."
+  },
+  "reproductive_toxicity": {
+    "reproductive_toxicity_studies": true,
+    "reproductive_warnings": "Delayed testicular maturation observed in dogs, not clinically relevant for adult cancer patients.",
+    "developmental_toxicity_warnings": "Belinostat is expected to cause developmental toxicity due to its mechanism of action."
+  },
+  "drug_interactions": {
+    "drug_interaction_studies": [
+      "CLN-20: Phase 1 study of belinostat in combination with warfarin",
+      "CLN-20 (Warfarin DDI study)"
+    ],
+    "interacting_drugs": [
+      "Warfarin"
+    ],
+    "cyp_enzyme_interactions": "Not Found",
+    "interaction_mechanism": "Not Found",
+    "clinical_significance": "Not Found"
+  },
+  "contraindications": {
+    "contraindications": [],
+    "contraindication_rationale": null
+  },
+  "special_populations": {
+    "pediatric_use": null,
+    "geriatric_use": null,
+    "hepatic_impairment_guidance": null,
+    "renal_impairment_guidance": null,
+    "pregnancy_category": null,
+    "lactation_guidance": null
+  },
+  "formulation_stability": {
+    "formulation_type": null,
+    "excipients": [],
+    "shelf_life": null,
+    "storage_conditions": null,
+    "reconstitution_instructions": null,
+    "stability_after_reconstitution": null
+  },
+  "semantic_relationships": {
+    "relationships": [
+      {
+        "subject": "Belinostat",
+        "predicate": "SPONSORED_BY",
+        "object": "Spectrum Pharmaceuticals, Inc.",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "MANUFACTURED_BY",
+        "object": "ONXEO, SA",
+        "confidence": "High"
+      },
+      {
+        "subject": "Version 13.0",
+        "predicate": "ISSUED_ON",
+        "object": "11-Apr-2016",
+        "confidence": "High"
+      },
+      {
+        "subject": "Version 13.0",
+        "predicate": "DATA_CUT_OFF_DATE",
+        "object": "15-Dec-2015",
+        "confidence": "High"
+      },
+      {
+        "subject": "Version 13.0",
+        "predicate": "SUPERSEDES",
+        "object": "Version 12.0",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "STORED_AT",
+        "object": "20º to 25℃; 68° to 77ºF",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "RECONSTITUTED_WITH",
+        "object": "Sterile Water for injection, USP",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "HDAC enzymes",
+        "confidence": "High"
+      },
+      {
+        "subject": "HDAC inhibition",
+        "predicate": "CAUSES",
+        "object": "Altered acetylation levels of histone and non-histone proteins",
+        "confidence": "High"
+      },
+      {
+        "subject": "Altered acetylation levels",
+        "predicate": "CAUSES",
+        "object": "Influenced chromatin accessibility and gene transcription",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "HDAC Class I",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "HDAC Class II",
+        "confidence": "High"
+      },
+      {
+        "subject": "HDAC inhibition",
+        "predicate": "CAUSES",
+        "object": "Acetylation of histone and non-histone proteins",
+        "confidence": "High"
+      },
+      {
+        "subject": "Acetylation changes",
+        "predicate": "CAUSES",
+        "object": "Cell cycle arrest",
+        "confidence": "High"
+      },
+      {
+        "subject": "Acetylation changes",
+        "predicate": "CAUSES",
+        "object": "Increased apoptosis",
+        "confidence": "High"
+      },
+      {
+        "subject": "Acetylation changes",
+        "predicate": "CAUSES",
+        "object": "Decreased cell proliferation",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "METABOLIZED_BY",
+        "object": "UGT1A1",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXCRETED_BY",
+        "object": "Renal and fecal routes",
+        "confidence": "Medium"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_HALF_LIFE",
+        "object": "1 hour",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "HDAC1",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "HDAC6",
+        "confidence": "High"
+      },
+      {
+        "subject": "HDAC inhibition",
+        "predicate": "CAUSES",
+        "object": "Accumulation of acetylated histones and non-histone proteins",
+        "confidence": "High"
+      },
+      {
+        "subject": "Accumulation of acetylated proteins",
+        "predicate": "CAUSES",
+        "object": "Cell cycle arrest and/or apoptosis",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SHOWS",
+        "object": "Preferential cytotoxicity towards tumor cells compared to normal cells",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DOES_NOT_AFFECT",
+        "object": "Cardiovascular or respiratory parameters (Dog)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DOES_NOT_AFFECT",
+        "object": "CNS (Rat)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_PK_PROFILE",
+        "object": "Rapid plasma clearance and slight accumulation after repeated dosing",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DISTRIBUTES_TO",
+        "object": "Gastro-intestinal tract (mucosal layers)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXCRETED_VIA",
+        "object": "Bile/feces and urine",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Gastrointestinal system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Hematopoietic system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Immune system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Genitourinary system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Dermal system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_REVERSIBLE_EFFECT_ON",
+        "object": "Hematopoietic system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_REVERSIBLE_EFFECT_ON",
+        "object": "Immune system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Thymus (Rat, 100 mg/kg/day)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "Testis (Dog, all dose levels)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "GI tract (Dog, 10 mg/kg/day)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_NOAEL",
+        "object": "200 mg/kg/day (Rat, Oral BID)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES_TOXICITY_IN",
+        "object": "GI tract (Dog, ≥50 mg/kg/day)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_NOAEL",
+        "object": "200/250 mg/kg/day (Rat, oral)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "IS_GENOTOXIC",
+        "object": "In vitro bacterial and murine lymphoma cells",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "IS_NON_CLASTOGENIC",
+        "object": "In vivo rat bone marrow micronucleus assay",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXEMPT_FROM",
+        "object": "Reproductive and developmental toxicity studies",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Carboplatin + paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Cisplatin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Dexamethasone",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Docetaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Doxorubicin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SYNERGISTIC_WITH",
+        "object": "Erlotinib",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Etoposide",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Irinotecan",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Sorafenib",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Sunitinib",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Trabectedin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "carboplatin/paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Patients",
+        "predicate": "RECEIVED",
+        "object": "IV belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV monotherapy",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "FOLLOWS_SCHEDULE",
+        "object": "Days 1-5 of 21-day cycle",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Study",
+        "predicate": "INVOLVES",
+        "object": "129 patients with relapsed or refractory PTCL",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV 30-min infusion",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Study",
+        "predicate": "EXPOSED_PATIENTS",
+        "object": "129 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "150-1500 mg/m² IV 30-min infusion",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "5-FU, bortezomib, carboplatin, paclitaxel, doxorubicin, idarubicin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Warfarin (Phase 1 study)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Dexamethasone after cycle 1",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV 30-min infusion Day 1-3 q21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-4",
+        "predicate": "COMPLETED_ON",
+        "object": "10-Mar-2008",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "5-fluorouracil",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "bortezomib",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "carboplatin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "doxorubicin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "idarubicin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "250-2000 mg/day PO under various regimens",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "FOLLOWS_SCHEDULE",
+        "object": "Continuous, Days 1-14 q21 days, Days 1-5 q21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-9 Study",
+        "predicate": "EXPOSED_PATIENTS",
+        "object": "120 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV Days 1-5 + CHOP",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Cyclophosphamide/Vincristine/Doxorubicin/Prednisone",
+        "confidence": "High"
+      },
+      {
+        "subject": "SPI-BEL-104",
+        "predicate": "INVESTIGATES",
+        "object": "Belinostat + CHOP regimen in PTCL",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² Days 1-5 + CHOP",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "FOLLOWS_SCHEDULE",
+        "object": "q21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "FOLLOWS_SCHEDULE",
+        "object": "Days 1-5 every 3 weeks",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INFUSION_DURATION",
+        "object": "30 minutes",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EVALUATED_WITH",
+        "object": "Warfarin (CLN-20 study)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "30-minute IV infusion on Days 1-5 every 3 weeks",
+        "confidence": "High"
+      },
+      {
+        "subject": "ANC <0.5×10⁹/L lasting for ≥7 days",
+        "predicate": "CONSIDERED_AS",
+        "object": "Dose limiting toxicity (DLT)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ESCALATED_TO",
+        "object": "1000 mg/m²/day",
+        "confidence": "High"
+      },
+      {
+        "subject": "Patients",
+        "predicate": "CONTINUED_TREATMENT",
+        "object": "Up to 8 cycles or until disease progression",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3 or 4 AEs",
+        "predicate": "RECURRING_AFTER",
+        "object": "2 dose reductions",
+        "confidence": "High"
+      },
+      {
+        "subject": "Serious AE (SAE)",
+        "predicate": "RELATED_TO",
+        "object": "Belinostat treatment",
+        "confidence": "High"
+      },
+      {
+        "subject": "Dose reductions",
+        "predicate": "ALLOWED_BY",
+        "object": "25% due to toxicity",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3 or 4 AEs",
+        "predicate": "REQUIRES",
+        "object": "Withdrawal from study",
+        "confidence": "High"
+      },
+      {
+        "subject": "Toxicity",
+        "predicate": "ALLOWS",
+        "object": "25% dose reduction",
+        "confidence": "High"
+      },
+      {
+        "subject": "Study drug administration >42 days",
+        "predicate": "TRIGGERS",
+        "object": "Discontinuation from study",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "1000 mg/m² IV 30-45 min infusion Days 1-5 every 21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "carboplatin and paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "FOLLOWS_SCHEDULE",
+        "object": "Days 1-5 every 21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Paclitaxel and Carboplatin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "30-minute IV infusion on Days 1-5 of a 21-day cycle",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "5-FU administered as a 96-hour IV infusion on Days 2-5 every 21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Prolongation of QTc interval >500 msec",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DOSE_ESCALATION_SCHEME",
+        "object": "300 mg/m² to 1,000 mg/m² Days 1-5",
+        "confidence": "High"
+      },
+      {
+        "subject": "5-FU",
+        "predicate": "DOSE_ESCALATION_SCHEME",
+        "object": "250 mg/m²/day to 1,000 mg/m²/day Days 1, 4, 8, and 11",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation >500 msec",
+        "predicate": "RESULTED_IN",
+        "object": "temporary withholding of belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation >500 msec",
+        "predicate": "RESULTED_IN",
+        "object": "25% dose reduction of belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation >500 msec following 2 dose reductions",
+        "predicate": "RESULTED_IN",
+        "object": "permanent discontinuation of belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-5 study",
+        "predicate": "ASSESSED",
+        "object": "safety and pharmacokinetics of belinostat in combination with bortezomib",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-5 study",
+        "predicate": "ASSESSED",
+        "object": "antitumor activity of belinostat plus bortezomib",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "30-minute IV infusion",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "bortezomib, carboplatin, paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Treatment cycles",
+        "predicate": "REPEATED_EVERY",
+        "object": "21 days",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Carboplatin and Paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_MTD",
+        "object": "1000 mg/m2 + carboplatin AUC 5 + paclitaxel 175 mg/m2",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation",
+        "predicate": "TRIGGERS",
+        "object": "Belinostat dose reduction by 25%",
+        "confidence": "High"
+      },
+      {
+        "subject": "Hematological or non-hematological toxicities",
+        "predicate": "ALLOW",
+        "object": "Maximum of 2 dose reductions by 25% each",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation",
+        "predicate": "MANAGED_BY",
+        "object": "dose reduction or treatment discontinuation",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-15 study",
+        "predicate": "EVALUATED",
+        "object": "safety, efficacy, pharmacodynamics, and pharmacokinetics",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat plus idarubicin",
+        "predicate": "ADMINISTERED_AS",
+        "object": "Schedule A (30-minute infusion) or Schedule B (48-hour infusion)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "Continuous IV infusion over 24 to 48 hours",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "COMBINED_WITH",
+        "object": "Idarubicin",
+        "confidence": "High"
+      },
+      {
+        "subject": "Idarubicin",
+        "predicate": "EVALUATED_AT_DOSE_STEPS",
+        "object": "5, 7.5, or 10 mg/m²/day",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ESCALATED_USING",
+        "object": "Accelerated titration design transitioning to 3+3 design",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation",
+        "predicate": "LEADS_TO",
+        "object": "Belinostat dose reduction",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation",
+        "predicate": "CAUSES",
+        "object": "Permanent discontinuation of belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "Central laboratory analysis",
+        "predicate": "DETERMINES",
+        "object": "Resumption of original belinostat dose",
+        "confidence": "High"
+      },
+      {
+        "subject": "SPI-BEL-1014",
+        "predicate": "HAS_PRIMARY_OBJECTIVE",
+        "object": "Determine MTD of Belinostat in combination with Carboplatin and Paclitaxel",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "Oral monotherapy at various doses and schedules",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ESCALATED_BY",
+        "object": "200 mg/m² increments",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_WITH",
+        "object": "CHOP regimen",
+        "confidence": "High"
+      },
+      {
+        "subject": "SPI-BEL-104",
+        "predicate": "DETERMINED",
+        "object": "Maximum Tolerated Dose for Belinostat",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTc interval prolongation",
+        "predicate": "RESULTED_IN",
+        "object": "Dose reductions",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DOSE_ESCALATION",
+        "object": "3+3 design in SPI-BEL-104",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_HALF_LIFE",
+        "object": "1.1 hours",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_CLEARANCE",
+        "object": "1240 mL/min",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_AUC",
+        "object": "21057-31358 h·ng/mL",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "HAS_PROTEIN_BINDING",
+        "object": "92.9%-95.8%",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "METABOLIZED_TO",
+        "object": "Belinostat glucuronide",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXCRETED_AS",
+        "object": "Belinostat glucuronide (30.5%) and 3-ASBA (4.61%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Height",
+        "predicate": "AFFECTS",
+        "object": "Belinostat clearance",
+        "confidence": "Medium"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "CYP2C8",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INHIBITS",
+        "object": "CYP2C9",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "SUBSTRATE_OF",
+        "object": "P-gp",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "63.0 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_AGE_RANGE",
+        "object": "29-81 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_GENDER_DISTRIBUTION",
+        "object": "Male 53.5%, Female 46.5%",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_ECOG_STATUS",
+        "object": "ECOG 0-1 (78.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_PTCL_SUBTYPES",
+        "object": "PTCL-NOS (64%), AITL (18%), ALK-negative ALCL (11%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "CLN-19 Population",
+        "predicate": "HAS_STAGE_DISTRIBUTION",
+        "object": "Stage III (35%), Stage IV (50%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "ECOG Performance Status",
+        "predicate": "DISTRIBUTION",
+        "object": "0: 34.1%, 1: 44.2%, 2: 20.9%, 3: 0.8%, 4: 0%",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "MEDIAN_DURATION_OF_RESPONSE",
+        "object": "13.6 months",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ORR_SUBGROUP_ANALYSIS",
+        "object": "AITL: 45.5%, PTCL-NOS: 23.4%, <65 years: 16.4%, ≥65 years: 35.6%",
+        "confidence": "High"
+      },
+      {
+        "subject": "Adverse reaction",
+        "predicate": "RESULTED_IN",
+        "object": "Belinostat discontinuation",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Hepatic failure",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "SAE rate of 47.3%",
+        "confidence": "High"
+      },
+      {
+        "subject": "QTcF prolongation",
+        "predicate": "AVERAGE_CHANGE",
+        "object": "8.3 msec",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "WELL_TOLERATED_BY",
+        "object": "Most patients in CLN-19",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "96.9% incidence of TEAEs",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "83.7% incidence of related AEs",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (41.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (37.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pyrexia (36.4%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia (31.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (28.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3-4 Anemia",
+        "predicate": "OBSERVED_IN",
+        "object": "11.6% of CLN-19 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3-4 Thrombocytopenia",
+        "predicate": "OBSERVED_IN",
+        "object": "7.8% of CLN-19 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3-4 Dyspnea",
+        "predicate": "OBSERVED_IN",
+        "object": "7.0% of CLN-19 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3-4 Neutropenia",
+        "predicate": "OBSERVED_IN",
+        "object": "6.2% of CLN-19 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 3-4 Hypokalemia",
+        "predicate": "OBSERVED_IN",
+        "object": "5.4% of CLN-19 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (42.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Constipation (23.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Dyspnea (22.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Diarrhea (21.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Edema Peripheral (20.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Rash (20.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Cough (19.4%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Chills (16.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pruritus (16.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Thrombocytopenia (16.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Blood Lactate Dehydrogenase Increased (15.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Decreased Appetite (15.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Headache (14.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Infusion Site Pain (14.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Hypokalemia (13.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Electrocardiogram QT Prolonged (11.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Abdominal Pain (10.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Hypotension (10.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Dizziness (10.1%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Leukopenia (10.1%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Neutropenia (10.1%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (38.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (28.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (24.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia (12.4%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Thrombocytopenia (10.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Electrocardiogram QT Prolonged (10.1%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "Hepatic failure death (Patient CLN19-154-001)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Thrombocytopenia (2.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (1.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Febrile Neutropenia (1.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Multi-Organ Failure (2.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pneumonia (7.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia (1.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (0.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Febrile neutropenia (1.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Group 2 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "62.0 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "Group 3 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "61.0 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "Group 4 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "62.0 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "Group 5 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "58.5 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "Group 6 Population",
+        "predicate": "HAS_MEDIAN_AGE",
+        "object": "63.0 years",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (73.4%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (48.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (48.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Constipation (39.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Diarrhea (30.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pyrexia (26.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Dyspnea (23.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Cough (21.4%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia (20.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (64.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (42.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (27.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Diarrhea (18.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Flushing (15.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Constipation (12.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anorexia (5.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Dysgeusia (5.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia (4.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Rash (4.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Thrombocytopenia (3.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Blood Creatinine Increased (2.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Hemoglobin Decreased (2.9%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Neutropenia (14.1%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Alopecia (29.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Platelet Count Decreased (7.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pyrexia (5.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Disease progression (4.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (9.5%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Febrile neutropenia (7.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatigue (4.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Pyrexia (13.0%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (2.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (1.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Febrile neutropenia (2.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Vomiting (2.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Fatigue",
+        "predicate": "LEADS_TO",
+        "object": "Discontinuation in 2.9% of Group 2 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Nausea",
+        "predicate": "LEADS_TO",
+        "object": "Discontinuation in 2.3% of Group 2 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Vomiting",
+        "predicate": "LEADS_TO",
+        "object": "Discontinuation in 2.3% of Group 2 patients",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Nausea (1.7%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Dyspnea (0.6%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Diarrhea (1.2%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Neuropathy Peripheral (Grade 3-4: 4.8%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Respiratory Failure (Grade 3-4: 4.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Serious Adverse Reactions (47.3%)",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "Treatment-related death due to hepatic failure",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ASSOCIATED_WITH",
+        "object": "Treatment-related death due to ventricular fibrillation",
+        "confidence": "High"
+      },
+      {
+        "subject": "Grade 4 Tumor Lysis Syndrome",
+        "predicate": "RESULTED_IN",
+        "object": "Multi-organ failure and death",
+        "confidence": "High"
+      },
+      {
+        "subject": "ECG analysis",
+        "predicate": "DID_NOT_IDENTIFY",
+        "object": "QTc prolongation",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Thrombocytopenia",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Leukopenia",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Anemia",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Fatal hepatotoxicity",
+        "confidence": "High"
+      },
+      {
+        "subject": "Liver function tests",
+        "predicate": "REQUIRED_BEFORE",
+        "object": "Each cycle",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "DISCONTINUED_IF",
+        "object": "Severe hepatic toxicity",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "CAUSES",
+        "object": "Teratogenicity and/or embryo-fetal lethality",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXCRETED_IN",
+        "object": "Human milk (potentially)",
+        "confidence": "Medium"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "METABOLIZED_IN",
+        "object": "Liver",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "EXCRETED_VIA",
+        "object": "Renal system",
+        "confidence": "High"
+      },
+      {
+        "subject": "Patients with hepatic impairment",
+        "predicate": "EXCLUDED_FROM",
+        "object": "Clinical trials",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat exposure",
+        "predicate": "UNAFFECTED_BY",
+        "object": "Creatinine Clearance >39 mL/min",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "IV 30-min infusion Days 1-5 in a 3 weekly schedule",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "ADMINISTERED_AS",
+        "object": "IV 30-minute infusion Days 1-5 in a 3 weekly schedule",
+        "confidence": "High"
+      },
+      {
+        "subject": "Belinostat",
+        "predicate": "INDUCES",
+        "object": "durable complete remissions in PTCL and cutaneous lymphoma",
+        "confidence": "High"
+      }
+    ]
+  },
+  "extraction_metadata": null,
+  "adverse_events": [],
+  "key_findings": "This section outlines administrative updates to the Investigator Brochure, including changes to grammar, formatting, study data, and storage conditions for Belinostat. The updated version is Version 13.0, issued on 11-Apr-2016, with a data cut-off date of 15-Dec-2015."
+}

@@ -1,0 +1,1200 @@
+{
+  "nodes": [
+    {
+      "id": "Belinostat",
+      "type": "Drug",
+      "properties": {
+        "lincspertid": "LSM-43181",
+        "perturbagenID": "BRD-K17743125",
+        "pubChemID": "6918638",
+        "stitchID": "CID6918638",
+        "Formulation_Type": "Lyophilized powder for injection",
+        "Formulation_Excipients": "L-Arginine; Mannitol; Sodium hydroxide",
+        "Formulation_Shelf_Life": "36 months",
+        "Formulation_Storage": "20\u00ba to 25\u2103 (68\u00b0 to 77\u00baF)",
+        "Formulation_Stability_After_Reconstitution": "12 hours at ambient temperature (15\u2103-25\u2103; 59\u00baF-77\u00b0F)",
+        "DDI_Interacting_Drugs": "5-FU; carboplatin; paclitaxel; bortezomib; docetaxel; erlotinib; trabectedin; sorafenib; Warfarin; CYP3A4 substrates",
+        "DDI_CYP_Interactions": "Interaction with CYP3A4 enzymes.",
+        "DDI_Clinical_Significance": "Potential for increased plasma levels of co-administered drugs metabolized by CYP3A4.",
+        "Contraindications_List": "Severe hepatic impairment; Hypersensitivity",
+        "Contraindications_Rationale": "Risk of severe toxicity in hepatic impairment and allergic reactions.",
+        "Special_Pop_Pediatric": "No pediatric patients included",
+        "Special_Pop_Hepatic_Impairment": "Moderate/severe impairment excluded",
+        "Special_Pop_Pregnancy": "Developmental toxicity warnings"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112515",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "10uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "HEPG2",
+      "type": "CellLine",
+      "properties": {},
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "liver",
+      "type": "Tissue",
+      "properties": {
+        "name": "liver"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC1",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC1"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC10",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC10"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC11",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC11"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC2",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC2"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC3",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC3"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC4",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC4"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC5",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC5"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC6",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC6"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC7",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC7"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC8",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC8"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "Target_HDAC9",
+      "type": "Target",
+      "properties": {
+        "symbol": "HDAC9"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112516",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "3.33uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112517",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "1.11uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112518",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "0.37uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112519",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "0.12uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_112520",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "0.04uM",
+        "time": "24h",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "LINCSCP_22329",
+      "type": "Transcriptomic_Signature",
+      "properties": {
+        "concentration": "10uM",
+        "time": "6h",
+        "is_exemplar": "1.0",
+        "cell_line": "HEPG2",
+        "tissue": "liver",
+        "gene_targets": "HDAC1|HDAC10|HDAC11|HDAC2|HDAC3|HDAC4|HDAC5|HDAC6|HDAC7|HDAC8|HDAC9",
+        "lincspertid": "LSM-43181"
+      },
+      "source_file": "meta_sigSearch"
+    },
+    {
+      "id": "AdverseEvent_Nausea",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Nausea"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Fatigue",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Fatigue"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Pyrexia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Pyrexia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Anemia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Anemia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Thrombocytopenia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Thrombocytopenia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Dyspnea",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Dyspnea"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Neutropenia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Neutropenia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Pneumonia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Pneumonia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Vomiting",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Vomiting"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Hypokalemia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Hypokalemia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Constipation",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Constipation"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Diarrhea",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Diarrhea"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Edema_Peripheral",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Edema Peripheral"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Rash",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Rash"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Cough",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Cough"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Chills",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Chills"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Pruritus",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Pruritus"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Blood_Lactate_Dehydrogenase_Increased",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Blood Lactate Dehydrogenase Increased"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Decreased_Appetite",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Decreased Appetite"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Headache",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Headache"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Infusion_Site_Pain",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Infusion Site Pain"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Electrocardiogram_QT_Prolonged",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Electrocardiogram QT Prolonged"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Abdominal_Pain",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Abdominal Pain"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Hypotension",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Hypotension"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Dizziness",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Dizziness"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "AdverseEvent_Leukopenia",
+      "type": "AdverseEvent",
+      "properties": {
+        "name": "Leukopenia"
+      },
+      "source_file": "consolidated_AE"
+    },
+    {
+      "id": "HIST1H2BK",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "HIST1H2BK",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "ETFB",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "ETFB",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "MIF",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "MIF",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "ALDOC",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "ALDOC",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "MAP4K4",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "MAP4K4",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "ITGB5",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "ITGB5",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "HK1",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "HK1",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "RPS6",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "RPS6",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "UBE2C",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "UBE2C",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "HSPD1",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "HSPD1",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "RAD9A",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "RAD9A",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "CCND1",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "CCND1",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "GRN",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "GRN",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "PLA2G15",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "PLA2G15",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "ZDHHC6",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "ZDHHC6",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "LGMN",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "LGMN",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "RNF167",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "RNF167",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "HMGA2",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "HMGA2",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "STXBP1",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "STXBP1",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    },
+    {
+      "id": "MCOLN1",
+      "type": "Biomarker",
+      "properties": {
+        "gene": "MCOLN1",
+        "source": "signature_top_20"
+      },
+      "source_file": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112515",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "HEPG2",
+      "target": "liver",
+      "relation": "derived_from",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC1",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC10",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC11",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC2",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC3",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC4",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC5",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC6",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC7",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC8",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "Target_HDAC9",
+      "relation": "targets",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112516",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112516",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112517",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112517",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112518",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112518",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112519",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112519",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_112520",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_112520",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "LINCSCP_22329",
+      "relation": "tested_in",
+      "properties": {}
+    },
+    {
+      "source": "LINCSCP_22329",
+      "target": "HEPG2",
+      "relation": "observed_in",
+      "properties": {}
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Nausea",
+      "relation": "causes",
+      "properties": {
+        "frequency": "41.9%",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Fatigue",
+      "relation": "causes",
+      "properties": {
+        "frequency": "37.2%",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Pyrexia",
+      "relation": "causes",
+      "properties": {
+        "frequency": "34.9%",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Anemia",
+      "relation": "causes",
+      "properties": {
+        "frequency": "31.8%",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Thrombocytopenia",
+      "relation": "causes",
+      "properties": {
+        "frequency": "10.9%",
+        "grade_3_4_count": "{'count': 9, 'percentage': '7.0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Dyspnea",
+      "relation": "causes",
+      "properties": {
+        "grade_3_4_count": "{'count': 8, 'percentage': '6.2%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Neutropenia",
+      "relation": "causes",
+      "properties": {
+        "grade_3_4_count": "{'count': 8, 'percentage': '6.2%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Pneumonia",
+      "relation": "causes",
+      "properties": {
+        "grade_3_4_count": "{'count': 7, 'percentage': '5.4%'}",
+        "is_sae": "Yes",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Vomiting",
+      "relation": "causes",
+      "properties": {
+        "frequency": "28.7%",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Hypokalemia",
+      "relation": "causes",
+      "properties": {
+        "frequency": "5.4%",
+        "grade_3_4_count": "{'percentage': '5.4%'}"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Constipation",
+      "relation": "causes",
+      "properties": {
+        "frequency": "23.3%",
+        "grade_3_4_count": "{'count': 1, 'percentage': '0.8%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Diarrhea",
+      "relation": "causes",
+      "properties": {
+        "frequency": "21.7%",
+        "grade_3_4_count": "{'count': 2, 'percentage': '1.6%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Edema_Peripheral",
+      "relation": "causes",
+      "properties": {
+        "frequency": "20.9%",
+        "grade_3_4_count": "{'count': 0, 'percentage': '0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Rash",
+      "relation": "causes",
+      "properties": {
+        "frequency": "20.2%",
+        "grade_3_4_count": "{'count': 1, 'percentage': '0.8%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Cough",
+      "relation": "causes",
+      "properties": {
+        "frequency": "19.4%",
+        "grade_3_4_count": "{'count': 0, 'percentage': '0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Chills",
+      "relation": "causes",
+      "properties": {
+        "frequency": "16.3%",
+        "grade_3_4_count": "{'count': 2, 'percentage': '1.6%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Pruritus",
+      "relation": "causes",
+      "properties": {
+        "frequency": "16.3%",
+        "grade_3_4_count": "{'count': 4, 'percentage': '3.1%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Blood_Lactate_Dehydrogenase_Increased",
+      "relation": "causes",
+      "properties": {
+        "frequency": "15.5%",
+        "grade_3_4_count": "{'count': 2, 'percentage': '1.6%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Decreased_Appetite",
+      "relation": "causes",
+      "properties": {
+        "frequency": "15.5%",
+        "grade_3_4_count": "{'count': 3, 'percentage': '2.3%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Headache",
+      "relation": "causes",
+      "properties": {
+        "frequency": "14.7%",
+        "grade_3_4_count": "{'count': 0, 'percentage': '0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Infusion_Site_Pain",
+      "relation": "causes",
+      "properties": {
+        "frequency": "14.0%",
+        "grade_3_4_count": "{'count': 0, 'percentage': '0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Electrocardiogram_QT_Prolonged",
+      "relation": "causes",
+      "properties": {
+        "frequency": "11.6%",
+        "grade_3_4_count": "{'count': 5, 'percentage': '3.9%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Abdominal_Pain",
+      "relation": "causes",
+      "properties": {
+        "frequency": "10.9%",
+        "grade_3_4_count": "{'count': 1, 'percentage': '0.8%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Hypotension",
+      "relation": "causes",
+      "properties": {
+        "frequency": "10.9%",
+        "grade_3_4_count": "{'count': 4, 'percentage': '3.1%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Dizziness",
+      "relation": "causes",
+      "properties": {
+        "frequency": "10.1%",
+        "grade_3_4_count": "{'count': 0, 'percentage': '0%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "Belinostat",
+      "target": "AdverseEvent_Leukopenia",
+      "relation": "causes",
+      "properties": {
+        "frequency": "10.1%",
+        "grade_3_4_count": "{'count': 3, 'percentage': '2.3%'}",
+        "is_teae": "Yes"
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "HIST1H2BK",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 10.0,
+        "p_value": 5.3393532652e-06
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "ETFB",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -10.0,
+        "p_value": 5.3393532652e-06
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "MIF",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -10.0,
+        "p_value": 5.3393532652e-06
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "ALDOC",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 10.0,
+        "p_value": 5.3393532652e-06
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "MAP4K4",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -9.18194,
+        "p_value": 4.94168634759e-05
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "ITGB5",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -8.92772,
+        "p_value": 8.38729683891e-05
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "HK1",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 8.51717,
+        "p_value": 0.0007453311118297
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "RPS6",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -7.68585,
+        "p_value": 0.0119693242013454
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "UBE2C",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -7.45501,
+        "p_value": 0.0013957726769149
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "HSPD1",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -7.42237,
+        "p_value": 0.0005123533774167
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "RAD9A",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 7.35703,
+        "p_value": 7.23577686585e-05
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "CCND1",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -6.99672,
+        "p_value": 5.11455182277e-05
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "GRN",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.98004,
+        "p_value": 3.99208147427e-05
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "PLA2G15",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.9499,
+        "p_value": 0.0002487341698724
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "ZDHHC6",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.83603,
+        "p_value": 0.0011104866862297
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "LGMN",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.78593,
+        "p_value": 0.0033344516996294
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "RNF167",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.72884,
+        "p_value": 0.0005144830211065
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "HMGA2",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": -6.60536,
+        "p_value": 0.0052108569070696
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "STXBP1",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.57629,
+        "p_value": 0.0017519906396046
+      }
+    },
+    {
+      "source": "LINCSCP_112515",
+      "target": "MCOLN1",
+      "relation": "associated_with",
+      "properties": {
+        "log_fold_change": 6.34365,
+        "p_value": 0.0001084745235857
+      }
+    }
+  ]
+}

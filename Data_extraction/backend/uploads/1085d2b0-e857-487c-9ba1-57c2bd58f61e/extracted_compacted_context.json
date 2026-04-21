@@ -1,0 +1,14 @@
+{
+  "document_summary": "Extraction from Investigator Brochure",
+  "drug": "Belinostat (Pan-HDAC inhibitor)",
+  "pivotal_study": "Not Found",
+  "efficacy_facts": {
+    "plasma_protein_binding": "Not Found",
+    "metabolism_pathway": "UGT1A1",
+    "dose_level": "Not Found Not Found",
+    "dose_schedule": "Not Found"
+  },
+  "source_document": "Investigator Brochure",
+  "extraction_version": "2.0",
+  "compaction_fallback": true
+}

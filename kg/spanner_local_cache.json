@@ -1,0 +1,849 @@
+{
+  "interactions": [
+    {
+      "id": "0356ac90-c50a-4609-927a-214431fefc07",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:36:39.541382"
+    }
+  ],
+  "chats": []
+}{
+  "interactions": [
+    {
+      "id": "c416281a-db33-4f97-bfbe-15357e770d2f",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 11:38:18.429961"
+    },
+    {
+      "id": "05223236-3742-436b-946a-487c796fdac4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 11:38:42.318308"
+    },
+    {
+      "id": "b5dc0ad3-449f-4aed-aa41-2f8b5c9c0201",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 11:39:57.114096"
+    },
+    {
+      "id": "93aa7897-2006-450f-93f3-1512c2cf396c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 11:40:07.332967"
+    },
+    {
+      "id": "8cab5b0c-bc95-42ec-b782-7afeb2e351e6",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 11:47:42.813491"
+    },
+    {
+      "id": "b397a56f-12db-4789-b6a6-78ab10f73265",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 12:01:40.516691"
+    },
+    {
+      "id": "8aea76e4-71a7-4802-b5a6-e5ea53a18cfb",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "haloperidol decanoate",
+      "created_at": "2026-04-16 12:02:03.166056"
+    },
+    {
+      "id": "e5b23b8f-e87b-4e96-802e-ac4c3f29d4e1",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "haloperidol decanoate",
+      "created_at": "2026-04-16 12:04:55.637913"
+    },
+    {
+      "id": "d3a4bed0-d28d-4a48-8f9f-2a275c2842d7",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "fentanyl",
+      "created_at": "2026-04-16 12:07:03.061710"
+    },
+    {
+      "id": "246b77ea-66fa-4909-8043-77f37bd953ee",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "esketamine",
+      "created_at": "2026-04-16 12:07:07.737147"
+    },
+    {
+      "id": "16756937-d76d-4f57-91db-63a330ab4108",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "fentanyl",
+      "created_at": "2026-04-16 12:07:16.288373"
+    },
+    {
+      "id": "02764d33-2213-4f6c-8889-d0607137cbc4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 12:08:09.081952"
+    },
+    {
+      "id": "6e66d79f-41f6-4a3b-91d3-bc872d22f784",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 13:44:32.757947"
+    },
+    {
+      "id": "539ad832-8adc-4950-bc20-e104b92510f6",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "fentanyl",
+      "created_at": "2026-04-16 13:49:49.295936"
+    },
+    {
+      "id": "a19027dc-bbae-4321-bbdb-2efce34df6aa",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "fentanyl",
+      "created_at": "2026-04-16 13:49:50.154512"
+    },
+    {
+      "id": "25bd48dd-2bad-42dd-bbd9-bb4c12a7901e",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 13:50:12.061100"
+    },
+    {
+      "id": "441ead38-b01a-410c-89c3-48ec19b8e6af",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "paliperidone",
+      "created_at": "2026-04-16 13:53:07.856433"
+    },
+    {
+      "id": "5d9e9ec7-5364-4bd1-9db2-9420c1772e8c",
+      "user_id": "guest",
+      "interaction_type": "ANALYZE_DRUG",
+      "target_id": "fentanyl",
+      "created_at": "2026-04-16 13:54:12.258738"
+    },
+    {
+      "id": "0e7e3613-f457-4bab-a363-e0bbacc6e961",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:08:48.607505"
+    },
+    {
+      "id": "8a6b6f3e-0682-4eb3-8690-8fc57558a096",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:08:48.789184"
+    },
+    {
+      "id": "7981948b-89c3-4065-b2cf-fa9863f011ff",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:16:59.641611"
+    },
+    {
+      "id": "d365d890-1dc4-4605-ab53-6f0f9ff59d0b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:19:16.171989"
+    },
+    {
+      "id": "2779ba24-e94f-4be4-a09c-cb46c0059053",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:25:01.081756"
+    },
+    {
+      "id": "3a24fc04-2b3d-4112-9a98-5a1388624d6d",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:25:01.236795"
+    },
+    {
+      "id": "434884cf-e587-448e-a006-8f8d54200733",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:51:33.652903"
+    },
+    {
+      "id": "858ce74a-3c35-4176-a7f2-4fdb8eecaedd",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-16 20:51:33.842927"
+    },
+    {
+      "id": "17bad81c-736f-4603-be37-3ce3fba7279b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 06:43:17.361201"
+    },
+    {
+      "id": "8ffd2ced-0409-4d8e-a29d-78f351c57b9b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 06:43:18.835647"
+    },
+    {
+      "id": "56585324-dc90-43db-98ad-fab5f9c2426c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 06:43:33.647504"
+    },
+    {
+      "id": "c7c3cb15-b32a-429f-afe2-d29be82b25e8",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 06:43:42.599212"
+    },
+    {
+      "id": "fd5ca919-157e-4ea6-8981-1f401248d421",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 09:41:02.341589"
+    },
+    {
+      "id": "84478983-caf9-4fa1-b9a4-7ef450e72639",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 09:41:03.182675"
+    },
+    {
+      "id": "b77b0979-7608-4555-9e91-13e475baec49",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 09:59:33.825272"
+    },
+    {
+      "id": "d02a57ef-aa83-45bb-9fa4-8c2c020fd69e",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 09:59:34.886231"
+    },
+    {
+      "id": "636f65f3-f99d-4dfd-8994-6f0dc3f34801",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:10:23.553552"
+    },
+    {
+      "id": "9946780d-c51e-4e40-8f2a-a67877e38c3c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:10:23.903702"
+    },
+    {
+      "id": "8d89eecc-8cd6-48c7-98ed-738290e1f1ea",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:10:49.953910"
+    },
+    {
+      "id": "4a521269-09ef-40be-972c-bbfba292f667",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:10:50.440571"
+    },
+    {
+      "id": "0a3f172d-3c04-4856-9978-d2a93de7aa52",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:11:53.268469"
+    },
+    {
+      "id": "070c3f62-fd18-40cf-ade6-991764bda378",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:11:53.775457"
+    },
+    {
+      "id": "861476a4-fd86-42d1-9072-14c2bf90ff95",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:15:27.155287"
+    },
+    {
+      "id": "07d0462f-1f8e-4981-97aa-679ab569da0c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 10:15:28.332046"
+    },
+    {
+      "id": "a9ca6e23-6b13-4866-913c-afcc12539398",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 12:05:06.437176"
+    },
+    {
+      "id": "2958ca59-885b-4c1c-9850-ac1668255a45",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 12:05:06.982751"
+    },
+    {
+      "id": "25e2a7d3-3fba-4bf1-afbf-1ab6f40ed36f",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 13:33:15.725495"
+    },
+    {
+      "id": "ed024303-ad49-417e-a3a2-92be8d549ad4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 13:33:16.329143"
+    },
+    {
+      "id": "e2e74033-b7c5-4da6-9f2d-3bcfd76ea521",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 13:58:38.107098"
+    },
+    {
+      "id": "faa78352-254c-4b9d-8935-7817b0dd119e",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 13:58:38.720850"
+    },
+    {
+      "id": "2ba3c300-4fdf-4956-b284-259deada5a82",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:04:08.448447"
+    },
+    {
+      "id": "6c9d814d-9381-485f-9d3c-81d5d4521846",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:04:10.520895"
+    },
+    {
+      "id": "2024da36-507c-433e-b0ed-a1cd1409190b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:05:39.335764"
+    },
+    {
+      "id": "af280eff-5126-4654-870e-dff6ab0f3b25",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:05:40.501048"
+    },
+    {
+      "id": "f23c9c09-9165-4cd1-8e04-b21396e8ba65",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:05:48.534039"
+    },
+    {
+      "id": "52085e14-4069-4e32-8b8e-6f598163718e",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:05:50.141783"
+    },
+    {
+      "id": "6861e87a-e461-46c2-9eee-5ffcb3df4c40",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:06:14.075909"
+    },
+    {
+      "id": "dfc90091-7a9d-420c-9b89-e0e37eb83abb",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:06:15.676239"
+    },
+    {
+      "id": "714d8b3f-115e-47d7-b0a0-aff8eed8e7b1",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:11.925261"
+    },
+    {
+      "id": "bf6d7c11-8803-45ae-916c-9ebac25751fc",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:13.504381"
+    },
+    {
+      "id": "680eff17-f079-4c25-b8b9-a0cf5ea53c12",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:16.178598"
+    },
+    {
+      "id": "7a2ac33b-97b7-481e-9827-190355c5a53d",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:16.200465"
+    },
+    {
+      "id": "3892c3b0-4160-4667-a10b-ac778eb940c2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:18.832832"
+    },
+    {
+      "id": "9baaaf00-9683-4e18-89c5-c2f4eef1da66",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:23.170536"
+    },
+    {
+      "id": "c4086558-dd4c-4e0f-aa2b-3f215d2ef39c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:33.180271"
+    },
+    {
+      "id": "fb43af55-72a9-4a62-b1ac-8537cc5246d2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:07:36.619263"
+    },
+    {
+      "id": "6c4ed2e5-67b1-4d47-becf-ca12bdc92750",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:02.807764"
+    },
+    {
+      "id": "c7f5c5a9-8b55-48c7-b31e-6f03c5d53594",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:04.342538"
+    },
+    {
+      "id": "acd8e133-e018-4854-9170-d1f8098a7d3a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:16.304379"
+    },
+    {
+      "id": "67ab3d45-7c40-4903-b878-65745addeb1d",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:22.164443"
+    },
+    {
+      "id": "6b0e4539-268e-447d-a6e8-90548f12789b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:26.605374"
+    },
+    {
+      "id": "e8c40575-9087-49c9-bcc5-80c6c8a45634",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:33.913890"
+    },
+    {
+      "id": "5b588fed-6102-432d-8e80-1f80ae211f56",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:37.120099"
+    },
+    {
+      "id": "ed04eae5-46be-4a8e-b750-57c2d6437237",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:09:40.518281"
+    },
+    {
+      "id": "e240bd20-16be-456e-9374-000691443227",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:40.923649"
+    },
+    {
+      "id": "64c66a6f-039c-4ca7-bc01-053b37a9a60a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:42.103728"
+    },
+    {
+      "id": "5016e1d7-8e91-4e4d-abbd-40c12f1c3292",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:46.231349"
+    },
+    {
+      "id": "0c229e89-8820-41fd-bb08-e45a6c6582e9",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:47.288381"
+    },
+    {
+      "id": "40afb6e7-341d-4eea-bf5c-07dbf87af095",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:49.768588"
+    },
+    {
+      "id": "10b58b80-e27d-4b4a-b685-f81e87e8168f",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:51.701767"
+    },
+    {
+      "id": "7bbe29ca-d48d-4006-b20e-86921404d32e",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:10:52.959335"
+    },
+    {
+      "id": "5cc08837-b093-4f5d-8595-92f2e70334e4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:12:02.921303"
+    },
+    {
+      "id": "03c34220-fa38-49d9-969d-91258e758d29",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:12:20.042598"
+    },
+    {
+      "id": "52ff8f23-b9ba-4722-a9d8-33fc9d313e0c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:12:24.455506"
+    },
+    {
+      "id": "521bb850-a621-409f-aae1-834934a23535",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:12:44.658575"
+    },
+    {
+      "id": "93ac4ca9-9a70-416f-a8c4-4a2e7a19f1cf",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:14:31.879763"
+    },
+    {
+      "id": "5a79435d-9a7c-496b-b854-86abf44b4e64",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:14:33.240243"
+    },
+    {
+      "id": "db52ac53-0cb1-4c84-9972-b2bb21a673a2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:15:24.062057"
+    },
+    {
+      "id": "cc25fe78-446c-4f5d-aa41-b92830ba57b2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:15:34.418681"
+    },
+    {
+      "id": "c739fd0c-9c98-4002-9a74-d8a3633afe79",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:17:25.209839"
+    },
+    {
+      "id": "6634473d-4bcd-487c-89f9-031659e144d4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:17:34.090486"
+    },
+    {
+      "id": "79e6605a-705b-41c7-a857-f61851906904",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:17:40.296471"
+    },
+    {
+      "id": "c688375d-5622-4db4-aac5-c0e34f863633",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:17:46.671641"
+    },
+    {
+      "id": "ee8d47bf-99a1-47fb-9fed-ac834e20d383",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:17:47.164582"
+    },
+    {
+      "id": "69ae79f2-b1e6-4fcb-94cd-265b04904297",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:19:02.257110"
+    },
+    {
+      "id": "67822bf7-793f-4b11-8db8-21e8d538e79a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:20:02.283482"
+    },
+    {
+      "id": "c4801a05-e614-49af-a7d0-59e07e1c088a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:20:03.812737"
+    },
+    {
+      "id": "62f9444e-b598-4a60-bcc5-eaab5cfb971a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:20:17.626567"
+    },
+    {
+      "id": "04ec29e0-467f-42f0-a586-cdbc127994fa",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:20:18.704978"
+    },
+    {
+      "id": "f2a482ad-c295-4b31-8cca-e2fc80f62ef5",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:21:13.933822"
+    },
+    {
+      "id": "978e250a-5d48-433b-8a9d-038e6eb054e2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:21:14.860065"
+    },
+    {
+      "id": "7f833f83-b47c-4f61-a2b5-059d91d3d737",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:23:27.881894"
+    },
+    {
+      "id": "a93fff78-d182-453c-bce7-74ecebaeea12",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:24:00.869945"
+    },
+    {
+      "id": "1fea2ec7-820d-431c-84d5-40173d151cc1",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:26:40.076584"
+    },
+    {
+      "id": "e97ffecf-d600-4134-aeb9-ea62b1971718",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:26:40.099877"
+    },
+    {
+      "id": "4f75345a-5548-4bd7-8aa5-6bfe4dc8380b",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:29:07.961379"
+    },
+    {
+      "id": "b38b49a3-3f5a-424b-a82b-00907e0771c7",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:29:09.390516"
+    },
+    {
+      "id": "7d094057-51fc-4466-b13b-a57bb9d59de2",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:32:12.922723"
+    },
+    {
+      "id": "e0a88b40-d362-4477-aa49-b45fcc318727",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:32:25.312585"
+    },
+    {
+      "id": "3c08410c-137f-49df-ad7e-a5ec04da208a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:32:28.131967"
+    },
+    {
+      "id": "761ad4bf-5b34-419e-a109-caf8dff5a6d4",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:32:35.407475"
+    },
+    {
+      "id": "3708a4b0-76f6-496c-9215-12525474ba08",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:36:32.987262"
+    },
+    {
+      "id": "85fb45f8-9280-4f95-ac57-20aed452974a",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:36:33.680624"
+    },
+    {
+      "id": "846c1723-76a2-44f0-ac38-22bdb706871c",
+      "user_id": "guest",
+      "interaction_type": "LIST_DRUGS",
+      "target_id": null,
+      "created_at": "2026-04-20 17:36:39.537173"
+    }
+  ],
+  "chats": [
+    {
+      "id": "918786c9-3f99-4afb-925f-ae796754b6dd",
+      "user_id": "guest",
+      "drug_context": "All",
+      "message": "cmax for fentanyl",
+      "response": "I'm analyzing the All Knowledge Graph. Fentanyl is a potent synthetic opioid analgesic. Analogues like Sufentanil and Carfentanil show significantly higher potency. Monitoring for respiratory depression is critical.",
+      "created_at": "2026-04-20 06:58:26.429708"
+    },
+    {
+      "id": "ec24c8cf-f62c-4c39-b00f-66765478462a",
+      "user_id": "guest",
+      "drug_context": "All",
+      "message": "what is the cmax for fentanyl",
+      "response": "I'm analyzing the All Knowledge Graph. Fentanyl is a potent synthetic opioid analgesic. Analogues like Sufentanil and Carfentanil show significantly higher potency. Monitoring for respiratory depression is critical.",
+      "created_at": "2026-04-20 06:58:59.193139"
+    },
+    {
+      "id": "87d2f4c2-e6c8-448e-8137-9e7442cb5003",
+      "user_id": "guest",
+      "drug_context": "Esketamine",
+      "message": "cmax of fentanyl",
+      "response": "I'm analyzing the Esketamine Knowledge Graph. Fentanyl is a potent synthetic opioid analgesic. Analogues like Sufentanil and Carfentanil show significantly higher potency. Monitoring for respiratory depression is critical.",
+      "created_at": "2026-04-20 09:41:44.872065"
+    },
+    {
+      "id": "d16eb2aa-482f-4248-bebf-231e00c4ac38",
+      "user_id": "guest",
+      "drug_context": "Risperidone",
+      "message": "cmax for paliperidone",
+      "response": "I'm analyzing the Risperidone Knowledge Graph. How can I help you explore the Risperidone relationships today?",
+      "created_at": "2026-04-20 10:00:40.184849"
+    },
+    {
+      "id": "c7a74b18-cdb8-4ba0-bd76-63c40c8db27b",
+      "user_id": "guest",
+      "drug_context": "Risperidone",
+      "message": "what cmax values are available ",
+      "response": "I'm analyzing the Risperidone Knowledge Graph. How can I help you explore the Risperidone relationships today?",
+      "created_at": "2026-04-20 10:00:57.880864"
+    },
+    {
+      "id": "b76a6f5e-6a98-46da-8af1-904a1c02a9ad",
+      "user_id": "guest",
+      "drug_context": "Tiletamine",
+      "message": "clinical data",
+      "response": "I'm analyzing the Tiletamine Knowledge Graph. How can I help you explore the Tiletamine relationships today?",
+      "created_at": "2026-04-20 10:29:16.460915"
+    }
+  ]
+}

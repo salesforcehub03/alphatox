@@ -1,0 +1,62 @@
+{
+  "document_summary": "Belinostat is a pan-HDAC inhibitor metabolized by UGT1A1 with 94% plasma protein binding; safety profile includes nausea, fatigue, hepatic failure, and hematologic toxicities; no pivotal study or efficacy data reported.",
+  "drug": "Belinostat, Pan-HDAC inhibitor",
+  "pivotal_study": "Not Found",
+  "efficacy_facts": {
+    "ORR": null,
+    "CR": null,
+    "PR": null,
+    "PFS": null,
+    "OS": null,
+    "DOR": null
+  },
+  "safety_facts": {
+    "top_aes": [
+      "Nausea",
+      "Fatigue",
+      "Pyrexia",
+      "Anemia",
+      "Vomiting",
+      "Hepatic failure",
+      "Pneumonia",
+      "Infection",
+      "Thrombocytopenia",
+      "Dyspnea",
+      "Neutropenia",
+      "Hypokalemia",
+      "Constipation",
+      "Diarrhea",
+      "Edema Peripheral",
+      "Rash",
+      "Cough",
+      "Chills",
+      "Pruritus",
+      "Blood Lactate Dehydrogenase Increased"
+    ],
+    "grade_3_4_aes": [],
+    "hepatotoxicity": "Hepatic failure reported",
+    "qtc": "Not Found"
+  },
+  "pk_facts": {
+    "t_half": null,
+    "protein_binding": "94%",
+    "metabolism": "UGT1A1",
+    "auc": null
+  },
+  "dose_facts": {
+    "dose": null,
+    "schedule": null,
+    "reductions": []
+  },
+  "eligibility_thresholds": {
+    "anc": null,
+    "platelets": null,
+    "bilirubin": null,
+    "alt_ast": null
+  },
+  "key_relationships": [
+    "Belinostat METABOLIZED_BY UGT1A1"
+  ],
+  "source_document": "Investigator Brochure",
+  "extraction_version": "2.0"
+}

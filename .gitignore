@@ -1,0 +1,24 @@
+node_modules/
+venv/
+.env
+*.pyc
+__pycache__/
+dist/
+build/
+.DS_Store
+logs/
+*.log
+*.ps1
+*.zip
+.gemini/
+*.txt
+!requirements.txt
+!de_err.txt
+!de_log.txt
+!kg_err.txt
+!kg_out.txt
+# (Re-including these specific logs if needed, but usually we exclude all .txt except requirements)
+*.txt
+!requirements.txt
+!README.md
+!GUIDE.md
