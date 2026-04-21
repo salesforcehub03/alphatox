@@ -75,12 +75,12 @@ def init_azure_openai():
     global AZURE_AI_READY, azure_client, AZURE_DEPLOYMENT
     try:
         from openai import AzureOpenAI
-        api_key = os.getenv("OPENAI_API_KEY")
-        api_base = os.getenv("OPENAI_API_BASE")
+        api_key = os.getenv("OPENAI_API_KEY") or os.getenv("AZURE_OPENAI_API_KEY")
+        api_base = os.getenv("OPENAI_API_BASE") or os.getenv("AZURE_OPENAI_ENDPOINT")
         api_version = os.getenv("OPENAI_API_VERSION", "2024-02-15-preview")
         
         if not api_key or not api_base:
-            raise ValueError("OPENAI_API_KEY or OPENAI_API_BASE not set in .env")
+            raise ValueError("OPENAI_API_KEY (or AZURE_OPENAI_API_KEY) and api_base not set")
         
         azure_client = AzureOpenAI(
             api_key=api_key,
